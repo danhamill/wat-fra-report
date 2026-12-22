@@ -4,6 +4,8 @@ Read-only study inspection, validation, and durable self-contained HTML reportin
 
 `wat-fra-report` explicitly selects one WAT simulation, follows its configured model linkage, compares configured scope with present results, and generates independent Hydrologic Sampler Statistics, Output Variable, and Sampling Season reports. Report types have separate input contracts and archive namespaces.
 
+[Browse the hosted Hundred Foot Dam report catalog](https://danhamill.github.io/wat-fra-report/).
+
 ## Quick start
 
 Requirements: Python 3.11 or newer and [`uv`](https://docs.astral.sh/uv/).
@@ -75,7 +77,7 @@ Simulation selection can be a name, a `.simulation` path relative to the study, 
 - [HEC-WAT DSS paths and run folders](docs/hec-wat-dss-paths.md): aggregate and lifecycle DSS locations, pathname structure, and realization indexing
 - [Aggregate DSS integration plan](docs/aggregate-dss-integration-plan.md): implementation phases, acceptance contract, traceability audit, and remaining Phase 7 work
 - [Browsable report package](examples/report-package/README.md): all three report types for one compact, synthetic ten-realization model state
-- [Hundred Foot Dam example reports](examples/HundredFootDamSimpleFRA_2023-08-10/A1-HSBS1/catalog.html) ([view on GitHub Pages](https://danhamill.github.io/wat-fra-report/)): one version of each report, with study-relative provenance and no raw source copies. Use [the example export script](examples/export-report-example.py) to create a sanitized copy of an existing archive.
+- [Hundred Foot Dam example reports](https://danhamill.github.io/wat-fra-report/): one version of each report, with study-relative provenance and no raw source copies. Use [the example export script](examples/export-report-example.py) to create a sanitized copy of an existing archive.
 - [PowerShell workflow](examples/run-study-report.ps1): validate, generate, and optionally open a report
 - [Architecture decisions](docs/decisions/README.md): source authority and discovery rationale
 
