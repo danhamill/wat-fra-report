@@ -1,0 +1,692 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<HSLifecycle HSAlternative="HSFC" Type="Hydrograph" Method="Artificial">
+  <HeadwaterFlows>
+    <Location Name="CCP1" />
+  </HeadwaterFlows>
+  <watersheds>
+    <watershed Name="Watershed 1" />
+  </watersheds>
+  <Seasons>
+    <Season />
+  </Seasons>
+  <FlowSeasonShapeSets>
+    <FlowSeasonShapeSet>
+      <Name />
+      <ShapeSets>
+        <ShapeSet Name="2006" />
+        <ShapeSet Name="2017" />
+        <ShapeSet Name="2020" />
+      </ShapeSets>
+    </FlowSeasonShapeSet>
+  </FlowSeasonShapeSets>
+  <PrecipSeasonShapeSets />
+  <SeasonRealizationSpecificPrimaryFlowDistributions>
+    <SeasonRealizationSpecificPrimaryFlowDistribution>
+      <Name />
+      <RealizationSpecificPrimaryFlowDistributions>
+        <PrimaryFlow Duration="Days1" DistributionData="CCP1: LogPearson3: Days1(MeanLog=3.66,StDvLog=0.30,Skew=-0.39) " />
+      </RealizationSpecificPrimaryFlowDistributions>
+    </SeasonRealizationSpecificPrimaryFlowDistribution>
+  </SeasonRealizationSpecificPrimaryFlowDistributions>
+  <SeasonRealizationSpecificPrecipDistributions>
+    <SeasonRealizationSpecificPrecipDistribution>
+      <Name />
+      <RealizationSpecificPrecipDistribution>
+        <Precip DistributionData="BASIN AVERAGE:Watershed 1: Pearson3: Days1(Mean=NaN,StDv=NaN,Skew=NaN) " />
+      </RealizationSpecificPrecipDistribution>
+    </SeasonRealizationSpecificPrecipDistribution>
+  </SeasonRealizationSpecificPrecipDistributions>
+  <WaterYears>
+    <WaterYear WaterYearNum="1" DateStart="15 November 1930, 00:00" DateEnd="16 June 1931, 00:00" StratificationWeight="0.1290364100439193">
+      <Events>
+        <Event EventDate="06Jun1931" EventDateStart="29May1931, 00:00" EventDateEnd="30Jun1931, 00:00" EventDayOfYear="522" ShapeSetName="2017">
+          <Location Name="CCP1" LocType="HdWtr" DssFile="C:\example\HundredFootDamSimpleFRA_2023-08-10\runs\A1\HSBS1\realization 3\lifecycle 5\A1-HSBS1.dss" DssPath="//CCP1/FLOW//1DAY/C:000001|A1:HSBS1:HydroSampl-HSFC/" DurationGranul="Peak" DurationValue="0.0">
+            <Magnitude Days1="910.0322140604032" />
+            <DurationOutputList>
+              <Entry Granul="Peak" Value="0.0" Magnitude="910.0322140604032" />
+              <Entry Granul="Days" Value="1.0" Magnitude="7580.0" />
+            </DurationOutputList>
+          </Location>
+        </Event>
+      </Events>
+    </WaterYear>
+    <WaterYear WaterYearNum="2" DateStart="15 November 1931, 00:00" DateEnd="16 June 1932, 00:00" StratificationWeight="0.11238601492689693">
+      <Events>
+        <Event EventDate="21Apr1932" EventDateStart="10Apr1932, 00:00" EventDateEnd="03May1932, 00:00" EventDayOfYear="477" ShapeSetName="2020">
+          <Location Name="CCP1" LocType="HdWtr" DssFile="C:\example\HundredFootDamSimpleFRA_2023-08-10\runs\A1\HSBS1\realization 3\lifecycle 5\A1-HSBS1.dss" DssPath="//CCP1/FLOW//1DAY/C:000002|A1:HSBS1:HydroSampl-HSFC/" DurationGranul="Peak" DurationValue="0.0">
+            <Magnitude Days1="2184.72425548363" />
+            <DurationOutputList>
+              <Entry Granul="Peak" Value="0.0" Magnitude="2184.72425548363" />
+              <Entry Granul="Days" Value="1.0" Magnitude="19100.0" />
+            </DurationOutputList>
+          </Location>
+        </Event>
+      </Events>
+    </WaterYear>
+    <WaterYear WaterYearNum="3" DateStart="15 November 1932, 00:00" DateEnd="16 June 1933, 00:00" StratificationWeight="0.09788412702158777">
+      <Events>
+        <Event EventDate="14May1933" EventDateStart="06May1933, 00:00" EventDateEnd="07Jun1933, 00:00" EventDayOfYear="500" ShapeSetName="2017">
+          <Location Name="CCP1" LocType="HdWtr" DssFile="C:\example\HundredFootDamSimpleFRA_2023-08-10\runs\A1\HSBS1\realization 3\lifecycle 5\A1-HSBS1.dss" DssPath="//CCP1/FLOW//1DAY/C:000003|A1:HSBS1:HydroSampl-HSFC/" DurationGranul="Peak" DurationValue="0.0">
+            <Magnitude Days1="3441.685915851359" />
+            <DurationOutputList>
+              <Entry Granul="Peak" Value="0.0" Magnitude="3441.685915851359" />
+              <Entry Granul="Days" Value="1.0" Magnitude="7580.0" />
+            </DurationOutputList>
+          </Location>
+        </Event>
+      </Events>
+    </WaterYear>
+    <WaterYear WaterYearNum="4" DateStart="15 November 1933, 00:00" DateEnd="16 June 1934, 00:00" StratificationWeight="0.08525351067043907">
+      <Events>
+        <Event EventDate="21Dec1933" EventDateStart="10Dec1933, 00:00" EventDateEnd="06Jan1934, 00:00" EventDayOfYear="355" ShapeSetName="2006">
+          <Location Name="CCP1" LocType="HdWtr" DssFile="C:\example\HundredFootDamSimpleFRA_2023-08-10\runs\A1\HSBS1\realization 3\lifecycle 5\A1-HSBS1.dss" DssPath="//CCP1/FLOW//1DAY/C:000004|A1:HSBS1:HydroSampl-HSFC/" DurationGranul="Peak" DurationValue="0.0">
+            <Magnitude Days1="3763.3813576649454" />
+            <DurationOutputList>
+              <Entry Granul="Peak" Value="0.0" Magnitude="3763.3813576649454" />
+              <Entry Granul="Days" Value="1.0" Magnitude="6690.0" />
+            </DurationOutputList>
+          </Location>
+        </Event>
+      </Events>
+    </WaterYear>
+    <WaterYear WaterYearNum="5" DateStart="15 November 1934, 00:00" DateEnd="16 June 1935, 00:00" StratificationWeight="0.07425270370988457">
+      <Events>
+        <Event EventDate="30Apr1935" EventDateStart="19Apr1935, 00:00" EventDateEnd="12May1935, 00:00" EventDayOfYear="485" ShapeSetName="2020">
+          <Location Name="CCP1" LocType="HdWtr" DssFile="C:\example\HundredFootDamSimpleFRA_2023-08-10\runs\A1\HSBS1\realization 3\lifecycle 5\A1-HSBS1.dss" DssPath="//CCP1/FLOW//1DAY/C:000005|A1:HSBS1:HydroSampl-HSFC/" DurationGranul="Peak" DurationValue="0.0">
+            <Magnitude Days1="4190.643778804834" />
+            <DurationOutputList>
+              <Entry Granul="Peak" Value="0.0" Magnitude="4190.643778804834" />
+              <Entry Granul="Days" Value="1.0" Magnitude="19100.0" />
+            </DurationOutputList>
+          </Location>
+        </Event>
+      </Events>
+    </WaterYear>
+    <WaterYear WaterYearNum="6" DateStart="15 November 1935, 00:00" DateEnd="16 June 1936, 00:00" StratificationWeight="0.06467140138710636">
+      <Events>
+        <Event EventDate="06Dec1935" EventDateStart="25Nov1935, 00:00" EventDateEnd="22Dec1935, 00:00" EventDayOfYear="340" ShapeSetName="2006">
+          <Location Name="CCP1" LocType="HdWtr" DssFile="C:\example\HundredFootDamSimpleFRA_2023-08-10\runs\A1\HSBS1\realization 3\lifecycle 5\A1-HSBS1.dss" DssPath="//CCP1/FLOW//1DAY/C:000006|A1:HSBS1:HydroSampl-HSFC/" DurationGranul="Peak" DurationValue="0.0">
+            <Magnitude Days1="4826.74644542148" />
+            <DurationOutputList>
+              <Entry Granul="Peak" Value="0.0" Magnitude="4826.74644542148" />
+              <Entry Granul="Days" Value="1.0" Magnitude="6690.0" />
+            </DurationOutputList>
+          </Location>
+        </Event>
+      </Events>
+    </WaterYear>
+    <WaterYear WaterYearNum="7" DateStart="15 November 1936, 00:00" DateEnd="16 June 1937, 00:00" StratificationWeight="0.056326435919604734">
+      <Events>
+        <Event EventDate="10Feb1937" EventDateStart="30Jan1937, 00:00" EventDateEnd="22Feb1937, 00:00" EventDayOfYear="407" ShapeSetName="2020">
+          <Location Name="CCP1" LocType="HdWtr" DssFile="C:\example\HundredFootDamSimpleFRA_2023-08-10\runs\A1\HSBS1\realization 3\lifecycle 5\A1-HSBS1.dss" DssPath="//CCP1/FLOW//1DAY/C:000007|A1:HSBS1:HydroSampl-HSFC/" DurationGranul="Peak" DurationValue="0.0">
+            <Magnitude Days1="5545.168041255401" />
+            <DurationOutputList>
+              <Entry Granul="Peak" Value="0.0" Magnitude="5545.168041255401" />
+              <Entry Granul="Days" Value="1.0" Magnitude="19100.0" />
+            </DurationOutputList>
+          </Location>
+        </Event>
+      </Events>
+    </WaterYear>
+    <WaterYear WaterYearNum="8" DateStart="15 November 1937, 00:00" DateEnd="16 June 1938, 00:00" StratificationWeight="0.049058274837970095">
+      <Events>
+        <Event EventDate="17Apr1938" EventDateStart="06Apr1938, 00:00" EventDateEnd="03May1938, 00:00" EventDayOfYear="472" ShapeSetName="2006">
+          <Location Name="CCP1" LocType="HdWtr" DssFile="C:\example\HundredFootDamSimpleFRA_2023-08-10\runs\A1\HSBS1\realization 3\lifecycle 5\A1-HSBS1.dss" DssPath="//CCP1/FLOW//1DAY/C:000008|A1:HSBS1:HydroSampl-HSFC/" DurationGranul="Peak" DurationValue="0.0">
+            <Magnitude Days1="6369.081261041085" />
+            <DurationOutputList>
+              <Entry Granul="Peak" Value="0.0" Magnitude="6369.081261041085" />
+              <Entry Granul="Days" Value="1.0" Magnitude="6690.0" />
+            </DurationOutputList>
+          </Location>
+        </Event>
+      </Events>
+    </WaterYear>
+    <WaterYear WaterYearNum="9" DateStart="15 November 1938, 00:00" DateEnd="16 June 1939, 00:00" StratificationWeight="0.042727971169930434">
+      <Events>
+        <Event EventDate="14Feb1939" EventDateStart="03Feb1939, 00:00" EventDateEnd="26Feb1939, 00:00" EventDayOfYear="410" ShapeSetName="2020">
+          <Location Name="CCP1" LocType="HdWtr" DssFile="C:\example\HundredFootDamSimpleFRA_2023-08-10\runs\A1\HSBS1\realization 3\lifecycle 5\A1-HSBS1.dss" DssPath="//CCP1/FLOW//1DAY/C:000009|A1:HSBS1:HydroSampl-HSFC/" DurationGranul="Peak" DurationValue="0.0">
+            <Magnitude Days1="6764.773082177464" />
+            <DurationOutputList>
+              <Entry Granul="Peak" Value="0.0" Magnitude="6764.773082177464" />
+              <Entry Granul="Days" Value="1.0" Magnitude="19100.0" />
+            </DurationOutputList>
+          </Location>
+        </Event>
+      </Events>
+    </WaterYear>
+    <WaterYear WaterYearNum="10" DateStart="15 November 1939, 00:00" DateEnd="16 June 1940, 00:00" StratificationWeight="0.037214507161702604">
+      <Events>
+        <Event EventDate="24Feb1940" EventDateStart="16Feb1940, 00:00" EventDateEnd="19Mar1940, 00:00" EventDayOfYear="420" ShapeSetName="2017">
+          <Location Name="CCP1" LocType="HdWtr" DssFile="C:\example\HundredFootDamSimpleFRA_2023-08-10\runs\A1\HSBS1\realization 3\lifecycle 5\A1-HSBS1.dss" DssPath="//CCP1/FLOW//1DAY/C:000010|A1:HSBS1:HydroSampl-HSFC/" DurationGranul="Peak" DurationValue="0.0">
+            <Magnitude Days1="7083.087776236887" />
+            <DurationOutputList>
+              <Entry Granul="Peak" Value="0.0" Magnitude="7083.087776236887" />
+              <Entry Granul="Days" Value="1.0" Magnitude="7580.0" />
+            </DurationOutputList>
+          </Location>
+        </Event>
+      </Events>
+    </WaterYear>
+    <WaterYear WaterYearNum="11" DateStart="15 November 1940, 00:00" DateEnd="16 June 1941, 00:00" StratificationWeight="0.03241248075600278">
+      <Events>
+        <Event EventDate="16Nov1940" EventDateStart="08Nov1940, 00:00" EventDateEnd="10Dec1940, 00:00" EventDayOfYear="321" ShapeSetName="2017">
+          <Location Name="CCP1" LocType="HdWtr" DssFile="C:\example\HundredFootDamSimpleFRA_2023-08-10\runs\A1\HSBS1\realization 3\lifecycle 5\A1-HSBS1.dss" DssPath="//CCP1/FLOW//1DAY/C:000011|A1:HSBS1:HydroSampl-HSFC/" DurationGranul="Peak" DurationValue="0.0">
+            <Magnitude Days1="7550.067036354271" />
+            <DurationOutputList>
+              <Entry Granul="Peak" Value="0.0" Magnitude="7550.067036354271" />
+              <Entry Granul="Days" Value="1.0" Magnitude="7580.0" />
+            </DurationOutputList>
+          </Location>
+        </Event>
+      </Events>
+    </WaterYear>
+    <WaterYear WaterYearNum="12" DateStart="15 November 1941, 00:00" DateEnd="16 June 1942, 00:00" StratificationWeight="0.028230090598630464">
+      <Events>
+        <Event EventDate="06May1942" EventDateStart="25Apr1942, 00:00" EventDateEnd="18May1942, 00:00" EventDayOfYear="491" ShapeSetName="2020">
+          <Location Name="CCP1" LocType="HdWtr" DssFile="C:\example\HundredFootDamSimpleFRA_2023-08-10\runs\A1\HSBS1\realization 3\lifecycle 5\A1-HSBS1.dss" DssPath="//CCP1/FLOW//1DAY/C:000012|A1:HSBS1:HydroSampl-HSFC/" DurationGranul="Peak" DurationValue="0.0">
+            <Magnitude Days1="8005.760699899548" />
+            <DurationOutputList>
+              <Entry Granul="Peak" Value="0.0" Magnitude="8005.760699899548" />
+              <Entry Granul="Days" Value="1.0" Magnitude="19100.0" />
+            </DurationOutputList>
+          </Location>
+        </Event>
+      </Events>
+    </WaterYear>
+    <WaterYear WaterYearNum="13" DateStart="15 November 1942, 00:00" DateEnd="16 June 1943, 00:00" StratificationWeight="0.024587381052568635">
+      <Events>
+        <Event EventDate="28Feb1943" EventDateStart="17Feb1943, 00:00" EventDateEnd="12Mar1943, 00:00" EventDayOfYear="424" ShapeSetName="2020">
+          <Location Name="CCP1" LocType="HdWtr" DssFile="C:\example\HundredFootDamSimpleFRA_2023-08-10\runs\A1\HSBS1\realization 3\lifecycle 5\A1-HSBS1.dss" DssPath="//CCP1/FLOW//1DAY/C:000013|A1:HSBS1:HydroSampl-HSFC/" DurationGranul="Peak" DurationValue="0.0">
+            <Magnitude Days1="8781.442476335997" />
+            <DurationOutputList>
+              <Entry Granul="Peak" Value="0.0" Magnitude="8781.442476335997" />
+              <Entry Granul="Days" Value="1.0" Magnitude="19100.0" />
+            </DurationOutputList>
+          </Location>
+        </Event>
+      </Events>
+    </WaterYear>
+    <WaterYear WaterYearNum="14" DateStart="15 November 1943, 00:00" DateEnd="16 June 1944, 00:00" StratificationWeight="0.021414713669163365">
+      <Events>
+        <Event EventDate="22Apr1944" EventDateStart="11Apr1944, 00:00" EventDateEnd="08May1944, 00:00" EventDayOfYear="478" ShapeSetName="2006">
+          <Location Name="CCP1" LocType="HdWtr" DssFile="C:\example\HundredFootDamSimpleFRA_2023-08-10\runs\A1\HSBS1\realization 3\lifecycle 5\A1-HSBS1.dss" DssPath="//CCP1/FLOW//1DAY/C:000014|A1:HSBS1:HydroSampl-HSFC/" DurationGranul="Peak" DurationValue="0.0">
+            <Magnitude Days1="9069.949038441675" />
+            <DurationOutputList>
+              <Entry Granul="Peak" Value="0.0" Magnitude="9069.949038441675" />
+              <Entry Granul="Days" Value="1.0" Magnitude="6690.0" />
+            </DurationOutputList>
+          </Location>
+        </Event>
+      </Events>
+    </WaterYear>
+    <WaterYear WaterYearNum="15" DateStart="15 November 1944, 00:00" DateEnd="16 June 1945, 00:00" StratificationWeight="0.01865143589517604">
+      <Events>
+        <Event EventDate="10May1945" EventDateStart="29Apr1945, 00:00" EventDateEnd="26May1945, 00:00" EventDayOfYear="496" ShapeSetName="2006">
+          <Location Name="CCP1" LocType="HdWtr" DssFile="C:\example\HundredFootDamSimpleFRA_2023-08-10\runs\A1\HSBS1\realization 3\lifecycle 5\A1-HSBS1.dss" DssPath="//CCP1/FLOW//1DAY/C:000015|A1:HSBS1:HydroSampl-HSFC/" DurationGranul="Peak" DurationValue="0.0">
+            <Magnitude Days1="9539.260422377063" />
+            <DurationOutputList>
+              <Entry Granul="Peak" Value="0.0" Magnitude="9539.260422377063" />
+              <Entry Granul="Days" Value="1.0" Magnitude="6690.0" />
+            </DurationOutputList>
+          </Location>
+        </Event>
+      </Events>
+    </WaterYear>
+    <WaterYear WaterYearNum="16" DateStart="15 November 1945, 00:00" DateEnd="16 June 1946, 00:00" StratificationWeight="0.016244721565098152">
+      <Events>
+        <Event EventDate="21Dec1945" EventDateStart="10Dec1945, 00:00" EventDateEnd="02Jan1946, 00:00" EventDayOfYear="355" ShapeSetName="2020">
+          <Location Name="CCP1" LocType="HdWtr" DssFile="C:\example\HundredFootDamSimpleFRA_2023-08-10\runs\A1\HSBS1\realization 3\lifecycle 5\A1-HSBS1.dss" DssPath="//CCP1/FLOW//1DAY/C:000016|A1:HSBS1:HydroSampl-HSFC/" DurationGranul="Peak" DurationValue="0.0">
+            <Magnitude Days1="10216.52972227473" />
+            <DurationOutputList>
+              <Entry Granul="Peak" Value="0.0" Magnitude="10216.52972227473" />
+              <Entry Granul="Days" Value="1.0" Magnitude="19100.0" />
+            </DurationOutputList>
+          </Location>
+        </Event>
+      </Events>
+    </WaterYear>
+    <WaterYear WaterYearNum="17" DateStart="15 November 1946, 00:00" DateEnd="16 June 1947, 00:00" StratificationWeight="0.014148561012174987">
+      <Events>
+        <Event EventDate="15May1947" EventDateStart="04May1947, 00:00" EventDateEnd="31May1947, 00:00" EventDayOfYear="500" ShapeSetName="2006">
+          <Location Name="CCP1" LocType="HdWtr" DssFile="C:\example\HundredFootDamSimpleFRA_2023-08-10\runs\A1\HSBS1\realization 3\lifecycle 5\A1-HSBS1.dss" DssPath="//CCP1/FLOW//1DAY/C:000017|A1:HSBS1:HydroSampl-HSFC/" DurationGranul="Peak" DurationValue="0.0">
+            <Magnitude Days1="10804.971680963688" />
+            <DurationOutputList>
+              <Entry Granul="Peak" Value="0.0" Magnitude="10804.971680963688" />
+              <Entry Granul="Days" Value="1.0" Magnitude="6690.0" />
+            </DurationOutputList>
+          </Location>
+        </Event>
+      </Events>
+    </WaterYear>
+    <WaterYear WaterYearNum="18" DateStart="15 November 1947, 00:00" DateEnd="16 June 1948, 00:00" StratificationWeight="0.012322881491876436">
+      <Events>
+        <Event EventDate="26Dec1947" EventDateStart="18Dec1947, 00:00" EventDateEnd="19Jan1948, 00:00" EventDayOfYear="360" ShapeSetName="2017">
+          <Location Name="CCP1" LocType="HdWtr" DssFile="C:\example\HundredFootDamSimpleFRA_2023-08-10\runs\A1\HSBS1\realization 3\lifecycle 5\A1-HSBS1.dss" DssPath="//CCP1/FLOW//1DAY/C:000018|A1:HSBS1:HydroSampl-HSFC/" DurationGranul="Peak" DurationValue="0.0">
+            <Magnitude Days1="10980.502322414364" />
+            <DurationOutputList>
+              <Entry Granul="Peak" Value="0.0" Magnitude="10980.502322414364" />
+              <Entry Granul="Days" Value="1.0" Magnitude="7580.0" />
+            </DurationOutputList>
+          </Location>
+        </Event>
+      </Events>
+    </WaterYear>
+    <WaterYear WaterYearNum="19" DateStart="15 November 1948, 00:00" DateEnd="16 June 1949, 00:00" StratificationWeight="0.010732781102768096">
+      <Events>
+        <Event EventDate="24Feb1949" EventDateStart="13Feb1949, 00:00" EventDateEnd="12Mar1949, 00:00" EventDayOfYear="421" ShapeSetName="2006">
+          <Location Name="CCP1" LocType="HdWtr" DssFile="C:\example\HundredFootDamSimpleFRA_2023-08-10\runs\A1\HSBS1\realization 3\lifecycle 5\A1-HSBS1.dss" DssPath="//CCP1/FLOW//1DAY/C:000019|A1:HSBS1:HydroSampl-HSFC/" DurationGranul="Peak" DurationValue="0.0">
+            <Magnitude Days1="11505.799797905544" />
+            <DurationOutputList>
+              <Entry Granul="Peak" Value="0.0" Magnitude="11505.799797905544" />
+              <Entry Granul="Days" Value="1.0" Magnitude="6690.0" />
+            </DurationOutputList>
+          </Location>
+        </Event>
+      </Events>
+    </WaterYear>
+    <WaterYear WaterYearNum="20" DateStart="15 November 1949, 00:00" DateEnd="16 June 1950, 00:00" StratificationWeight="0.009347861559479753">
+      <Events>
+        <Event EventDate="15Jan1950" EventDateStart="07Jan1950, 00:00" EventDateEnd="08Feb1950, 00:00" EventDayOfYear="380" ShapeSetName="2017">
+          <Location Name="CCP1" LocType="HdWtr" DssFile="C:\example\HundredFootDamSimpleFRA_2023-08-10\runs\A1\HSBS1\realization 3\lifecycle 5\A1-HSBS1.dss" DssPath="//CCP1/FLOW//1DAY/C:000020|A1:HSBS1:HydroSampl-HSFC/" DurationGranul="Peak" DurationValue="0.0">
+            <Magnitude Days1="12224.536754353743" />
+            <DurationOutputList>
+              <Entry Granul="Peak" Value="0.0" Magnitude="12224.536754353743" />
+              <Entry Granul="Days" Value="1.0" Magnitude="7580.0" />
+            </DurationOutputList>
+          </Location>
+        </Event>
+      </Events>
+    </WaterYear>
+    <WaterYear WaterYearNum="21" DateStart="15 November 1950, 00:00" DateEnd="16 June 1951, 00:00" StratificationWeight="0.00814164706225684">
+      <Events>
+        <Event EventDate="01May1951" EventDateStart="20Apr1951, 00:00" EventDateEnd="17May1951, 00:00" EventDayOfYear="486" ShapeSetName="2006">
+          <Location Name="CCP1" LocType="HdWtr" DssFile="C:\example\HundredFootDamSimpleFRA_2023-08-10\runs\A1\HSBS1\realization 3\lifecycle 5\A1-HSBS1.dss" DssPath="//CCP1/FLOW//1DAY/C:000021|A1:HSBS1:HydroSampl-HSFC/" DurationGranul="Peak" DurationValue="0.0">
+            <Magnitude Days1="12777.153247925924" />
+            <DurationOutputList>
+              <Entry Granul="Peak" Value="0.0" Magnitude="12777.153247925924" />
+              <Entry Granul="Days" Value="1.0" Magnitude="6690.0" />
+            </DurationOutputList>
+          </Location>
+        </Event>
+      </Events>
+    </WaterYear>
+    <WaterYear WaterYearNum="22" DateStart="15 November 1951, 00:00" DateEnd="16 June 1952, 00:00" StratificationWeight="0.007091078153498631">
+      <Events>
+        <Event EventDate="01Dec1951" EventDateStart="20Nov1951, 00:00" EventDateEnd="13Dec1951, 00:00" EventDayOfYear="335" ShapeSetName="2020">
+          <Location Name="CCP1" LocType="HdWtr" DssFile="C:\example\HundredFootDamSimpleFRA_2023-08-10\runs\A1\HSBS1\realization 3\lifecycle 5\A1-HSBS1.dss" DssPath="//CCP1/FLOW//1DAY/C:000022|A1:HSBS1:HydroSampl-HSFC/" DurationGranul="Peak" DurationValue="0.0">
+            <Magnitude Days1="13122.989693093343" />
+            <DurationOutputList>
+              <Entry Granul="Peak" Value="0.0" Magnitude="13122.989693093343" />
+              <Entry Granul="Days" Value="1.0" Magnitude="19100.0" />
+            </DurationOutputList>
+          </Location>
+        </Event>
+      </Events>
+    </WaterYear>
+    <WaterYear WaterYearNum="23" DateStart="15 November 1952, 00:00" DateEnd="16 June 1953, 00:00" StratificationWeight="0.0061760708852303114">
+      <Events>
+        <Event EventDate="11Feb1953" EventDateStart="31Jan1953, 00:00" EventDateEnd="27Feb1953, 00:00" EventDayOfYear="408" ShapeSetName="2006">
+          <Location Name="CCP1" LocType="HdWtr" DssFile="C:\example\HundredFootDamSimpleFRA_2023-08-10\runs\A1\HSBS1\realization 3\lifecycle 5\A1-HSBS1.dss" DssPath="//CCP1/FLOW//1DAY/C:000023|A1:HSBS1:HydroSampl-HSFC/" DurationGranul="Peak" DurationValue="0.0">
+            <Magnitude Days1="13724.053088044131" />
+            <DurationOutputList>
+              <Entry Granul="Peak" Value="0.0" Magnitude="13724.053088044131" />
+              <Entry Granul="Days" Value="1.0" Magnitude="6690.0" />
+            </DurationOutputList>
+          </Location>
+        </Event>
+      </Events>
+    </WaterYear>
+    <WaterYear WaterYearNum="24" DateStart="15 November 1953, 00:00" DateEnd="16 June 1954, 00:00" StratificationWeight="0.005379132870023451">
+      <Events>
+        <Event EventDate="06Dec1953" EventDateStart="25Nov1953, 00:00" EventDateEnd="22Dec1953, 00:00" EventDayOfYear="340" ShapeSetName="2006">
+          <Location Name="CCP1" LocType="HdWtr" DssFile="C:\example\HundredFootDamSimpleFRA_2023-08-10\runs\A1\HSBS1\realization 3\lifecycle 5\A1-HSBS1.dss" DssPath="//CCP1/FLOW//1DAY/C:000024|A1:HSBS1:HydroSampl-HSFC/" DurationGranul="Peak" DurationValue="0.0">
+            <Magnitude Days1="13976.327889747423" />
+            <DurationOutputList>
+              <Entry Granul="Peak" Value="0.0" Magnitude="13976.327889747423" />
+              <Entry Granul="Days" Value="1.0" Magnitude="6690.0" />
+            </DurationOutputList>
+          </Location>
+        </Event>
+      </Events>
+    </WaterYear>
+    <WaterYear WaterYearNum="25" DateStart="15 November 1954, 00:00" DateEnd="16 June 1955, 00:00" StratificationWeight="0.004685028875326291">
+      <Events>
+        <Event EventDate="07May1955" EventDateStart="29Apr1955, 00:00" EventDateEnd="31May1955, 00:00" EventDayOfYear="492" ShapeSetName="2017">
+          <Location Name="CCP1" LocType="HdWtr" DssFile="C:\example\HundredFootDamSimpleFRA_2023-08-10\runs\A1\HSBS1\realization 3\lifecycle 5\A1-HSBS1.dss" DssPath="//CCP1/FLOW//1DAY/C:000025|A1:HSBS1:HydroSampl-HSFC/" DurationGranul="Peak" DurationValue="0.0">
+            <Magnitude Days1="14416.396745539872" />
+            <DurationOutputList>
+              <Entry Granul="Peak" Value="0.0" Magnitude="14416.396745539872" />
+              <Entry Granul="Days" Value="1.0" Magnitude="7580.0" />
+            </DurationOutputList>
+          </Location>
+        </Event>
+      </Events>
+    </WaterYear>
+    <WaterYear WaterYearNum="26" DateStart="15 November 1955, 00:00" DateEnd="16 June 1956, 00:00" StratificationWeight="0.0040804895683022036">
+      <Events>
+        <Event EventDate="24May1956" EventDateStart="16May1956, 00:00" EventDateEnd="17Jun1956, 00:00" EventDayOfYear="510" ShapeSetName="2017">
+          <Location Name="CCP1" LocType="HdWtr" DssFile="C:\example\HundredFootDamSimpleFRA_2023-08-10\runs\A1\HSBS1\realization 3\lifecycle 5\A1-HSBS1.dss" DssPath="//CCP1/FLOW//1DAY/C:000026|A1:HSBS1:HydroSampl-HSFC/" DurationGranul="Peak" DurationValue="0.0">
+            <Magnitude Days1="14890.719359913111" />
+            <DurationOutputList>
+              <Entry Granul="Peak" Value="0.0" Magnitude="14890.719359913111" />
+              <Entry Granul="Days" Value="1.0" Magnitude="7580.0" />
+            </DurationOutputList>
+          </Location>
+        </Event>
+      </Events>
+    </WaterYear>
+    <WaterYear WaterYearNum="27" DateStart="15 November 1956, 00:00" DateEnd="16 June 1957, 00:00" StratificationWeight="0.0035539578431866836">
+      <Events>
+        <Event EventDate="05Jan1957" EventDateStart="25Dec1956, 00:00" EventDateEnd="17Jan1957, 00:00" EventDayOfYear="371" ShapeSetName="2020">
+          <Location Name="CCP1" LocType="HdWtr" DssFile="C:\example\HundredFootDamSimpleFRA_2023-08-10\runs\A1\HSBS1\realization 3\lifecycle 5\A1-HSBS1.dss" DssPath="//CCP1/FLOW//1DAY/C:000027|A1:HSBS1:HydroSampl-HSFC/" DurationGranul="Peak" DurationValue="0.0">
+            <Magnitude Days1="15430.40960371383" />
+            <DurationOutputList>
+              <Entry Granul="Peak" Value="0.0" Magnitude="15430.40960371383" />
+              <Entry Granul="Days" Value="1.0" Magnitude="19100.0" />
+            </DurationOutputList>
+          </Location>
+        </Event>
+      </Events>
+    </WaterYear>
+    <WaterYear WaterYearNum="28" DateStart="15 November 1957, 00:00" DateEnd="16 June 1958, 00:00" StratificationWeight="0.0030953678816545427">
+      <Events>
+        <Event EventDate="30May1958" EventDateStart="19May1958, 00:00" EventDateEnd="11Jun1958, 00:00" EventDayOfYear="515" ShapeSetName="2020">
+          <Location Name="CCP1" LocType="HdWtr" DssFile="C:\example\HundredFootDamSimpleFRA_2023-08-10\runs\A1\HSBS1\realization 3\lifecycle 5\A1-HSBS1.dss" DssPath="//CCP1/FLOW//1DAY/C:000028|A1:HSBS1:HydroSampl-HSFC/" DurationGranul="Peak" DurationValue="0.0">
+            <Magnitude Days1="16182.909062160095" />
+            <DurationOutputList>
+              <Entry Granul="Peak" Value="0.0" Magnitude="16182.909062160097" />
+              <Entry Granul="Days" Value="1.0" Magnitude="19100.0" />
+            </DurationOutputList>
+          </Location>
+        </Event>
+      </Events>
+    </WaterYear>
+    <WaterYear WaterYearNum="29" DateStart="15 November 1958, 00:00" DateEnd="16 June 1959, 00:00" StratificationWeight="0.002695952722440609">
+      <Events>
+        <Event EventDate="10Jan1959" EventDateStart="30Dec1958, 00:00" EventDateEnd="22Jan1959, 00:00" EventDayOfYear="375" ShapeSetName="2020">
+          <Location Name="CCP1" LocType="HdWtr" DssFile="C:\example\HundredFootDamSimpleFRA_2023-08-10\runs\A1\HSBS1\realization 3\lifecycle 5\A1-HSBS1.dss" DssPath="//CCP1/FLOW//1DAY/C:000029|A1:HSBS1:HydroSampl-HSFC/" DurationGranul="Peak" DurationValue="0.0">
+            <Magnitude Days1="16680.91404599978" />
+            <DurationOutputList>
+              <Entry Granul="Peak" Value="0.0" Magnitude="16680.91404599978" />
+              <Entry Granul="Days" Value="1.0" Magnitude="19100.0" />
+            </DurationOutputList>
+          </Location>
+        </Event>
+      </Events>
+    </WaterYear>
+    <WaterYear WaterYearNum="30" DateStart="15 November 1959, 00:00" DateEnd="16 June 1960, 00:00" StratificationWeight="0.0023480766614887294">
+      <Events>
+        <Event EventDate="11Mar1960" EventDateStart="03Mar1960, 00:00" EventDateEnd="04Apr1960, 00:00" EventDayOfYear="436" ShapeSetName="2017">
+          <Location Name="CCP1" LocType="HdWtr" DssFile="C:\example\HundredFootDamSimpleFRA_2023-08-10\runs\A1\HSBS1\realization 3\lifecycle 5\A1-HSBS1.dss" DssPath="//CCP1/FLOW//1DAY/C:000030|A1:HSBS1:HydroSampl-HSFC/" DurationGranul="Peak" DurationValue="0.0">
+            <Magnitude Days1="17050.414827351346" />
+            <DurationOutputList>
+              <Entry Granul="Peak" Value="0.0" Magnitude="17050.414827351346" />
+              <Entry Granul="Days" Value="1.0" Magnitude="7580.0" />
+            </DurationOutputList>
+          </Location>
+        </Event>
+      </Events>
+    </WaterYear>
+    <WaterYear WaterYearNum="31" DateStart="15 November 1960, 00:00" DateEnd="16 June 1961, 00:00" StratificationWeight="0.0020450892785822683">
+      <Events>
+        <Event EventDate="29Apr1961" EventDateStart="18Apr1961, 00:00" EventDateEnd="15May1961, 00:00" EventDayOfYear="485" ShapeSetName="2006">
+          <Location Name="CCP1" LocType="HdWtr" DssFile="C:\example\HundredFootDamSimpleFRA_2023-08-10\runs\A1\HSBS1\realization 3\lifecycle 5\A1-HSBS1.dss" DssPath="//CCP1/FLOW//1DAY/C:000031|A1:HSBS1:HydroSampl-HSFC/" DurationGranul="Peak" DurationValue="0.0">
+            <Magnitude Days1="17274.10428060559" />
+            <DurationOutputList>
+              <Entry Granul="Peak" Value="0.0" Magnitude="17274.10428060559" />
+              <Entry Granul="Days" Value="1.0" Magnitude="6690.0" />
+            </DurationOutputList>
+          </Location>
+        </Event>
+      </Events>
+    </WaterYear>
+    <WaterYear WaterYearNum="32" DateStart="15 November 1961, 00:00" DateEnd="16 June 1962, 00:00" StratificationWeight="0.0017811982998546805">
+      <Events>
+        <Event EventDate="05Dec1961" EventDateStart="24Nov1961, 00:00" EventDateEnd="17Dec1961, 00:00" EventDayOfYear="339" ShapeSetName="2020">
+          <Location Name="CCP1" LocType="HdWtr" DssFile="C:\example\HundredFootDamSimpleFRA_2023-08-10\runs\A1\HSBS1\realization 3\lifecycle 5\A1-HSBS1.dss" DssPath="//CCP1/FLOW//1DAY/C:000032|A1:HSBS1:HydroSampl-HSFC/" DurationGranul="Peak" DurationValue="0.0">
+            <Magnitude Days1="18142.21185489999" />
+            <DurationOutputList>
+              <Entry Granul="Peak" Value="0.0" Magnitude="18142.21185489999" />
+              <Entry Granul="Days" Value="1.0" Magnitude="19100.0" />
+            </DurationOutputList>
+          </Location>
+        </Event>
+      </Events>
+    </WaterYear>
+    <WaterYear WaterYearNum="33" DateStart="15 November 1962, 00:00" DateEnd="16 June 1963, 00:00" StratificationWeight="0.0015513588656651534">
+      <Events>
+        <Event EventDate="08Feb1963" EventDateStart="31Jan1963, 00:00" EventDateEnd="04Mar1963, 00:00" EventDayOfYear="404" ShapeSetName="2017">
+          <Location Name="CCP1" LocType="HdWtr" DssFile="C:\example\HundredFootDamSimpleFRA_2023-08-10\runs\A1\HSBS1\realization 3\lifecycle 5\A1-HSBS1.dss" DssPath="//CCP1/FLOW//1DAY/C:000033|A1:HSBS1:HydroSampl-HSFC/" DurationGranul="Peak" DurationValue="0.0">
+            <Magnitude Days1="18554.216872068995" />
+            <DurationOutputList>
+              <Entry Granul="Peak" Value="0.0" Magnitude="18554.216872068995" />
+              <Entry Granul="Days" Value="1.0" Magnitude="7580.0" />
+            </DurationOutputList>
+          </Location>
+        </Event>
+      </Events>
+    </WaterYear>
+    <WaterYear WaterYearNum="34" DateStart="15 November 1963, 00:00" DateEnd="16 June 1964, 00:00" StratificationWeight="0.001351177086949873">
+      <Events>
+        <Event EventDate="16Apr1964" EventDateStart="05Apr1964, 00:00" EventDateEnd="02May1964, 00:00" EventDayOfYear="472" ShapeSetName="2006">
+          <Location Name="CCP1" LocType="HdWtr" DssFile="C:\example\HundredFootDamSimpleFRA_2023-08-10\runs\A1\HSBS1\realization 3\lifecycle 5\A1-HSBS1.dss" DssPath="//CCP1/FLOW//1DAY/C:000034|A1:HSBS1:HydroSampl-HSFC/" DurationGranul="Peak" DurationValue="0.0">
+            <Magnitude Days1="18777.24343835048" />
+            <DurationOutputList>
+              <Entry Granul="Peak" Value="0.0" Magnitude="18777.24343835048" />
+              <Entry Granul="Days" Value="1.0" Magnitude="6690.0" />
+            </DurationOutputList>
+          </Location>
+        </Event>
+      </Events>
+    </WaterYear>
+    <WaterYear WaterYearNum="35" DateStart="15 November 1964, 00:00" DateEnd="16 June 1965, 00:00" StratificationWeight="0.0011768260463163038">
+      <Events>
+        <Event EventDate="14Feb1965" EventDateStart="06Feb1965, 00:00" EventDateEnd="10Mar1965, 00:00" EventDayOfYear="411" ShapeSetName="2017">
+          <Location Name="CCP1" LocType="HdWtr" DssFile="C:\example\HundredFootDamSimpleFRA_2023-08-10\runs\A1\HSBS1\realization 3\lifecycle 5\A1-HSBS1.dss" DssPath="//CCP1/FLOW//1DAY/C:000035|A1:HSBS1:HydroSampl-HSFC/" DurationGranul="Peak" DurationValue="0.0">
+            <Magnitude Days1="19331.91532070178" />
+            <DurationOutputList>
+              <Entry Granul="Peak" Value="0.0" Magnitude="19331.91532070178" />
+              <Entry Granul="Days" Value="1.0" Magnitude="7580.0" />
+            </DurationOutputList>
+          </Location>
+        </Event>
+      </Events>
+    </WaterYear>
+    <WaterYear WaterYearNum="36" DateStart="15 November 1965, 00:00" DateEnd="16 June 1966, 00:00" StratificationWeight="0.0010249726380534563">
+      <Events>
+        <Event EventDate="22Apr1966" EventDateStart="11Apr1966, 00:00" EventDateEnd="04May1966, 00:00" EventDayOfYear="477" ShapeSetName="2020">
+          <Location Name="CCP1" LocType="HdWtr" DssFile="C:\example\HundredFootDamSimpleFRA_2023-08-10\runs\A1\HSBS1\realization 3\lifecycle 5\A1-HSBS1.dss" DssPath="//CCP1/FLOW//1DAY/C:000036|A1:HSBS1:HydroSampl-HSFC/" DurationGranul="Peak" DurationValue="0.0">
+            <Magnitude Days1="19837.081893687377" />
+            <DurationOutputList>
+              <Entry Granul="Peak" Value="0.0" Magnitude="19837.081893687377" />
+              <Entry Granul="Days" Value="1.0" Magnitude="19100.0" />
+            </DurationOutputList>
+          </Location>
+        </Event>
+      </Events>
+    </WaterYear>
+    <WaterYear WaterYearNum="37" DateStart="15 November 1966, 00:00" DateEnd="16 June 1967, 00:00" StratificationWeight="8.92713848445803E-4">
+      <Events>
+        <Event EventDate="25Apr1967" EventDateStart="17Apr1967, 00:00" EventDateEnd="19May1967, 00:00" EventDayOfYear="480" ShapeSetName="2017">
+          <Location Name="CCP1" LocType="HdWtr" DssFile="C:\example\HundredFootDamSimpleFRA_2023-08-10\runs\A1\HSBS1\realization 3\lifecycle 5\A1-HSBS1.dss" DssPath="//CCP1/FLOW//1DAY/C:000037|A1:HSBS1:HydroSampl-HSFC/" DurationGranul="Peak" DurationValue="0.0">
+            <Magnitude Days1="20216.490201503122" />
+            <DurationOutputList>
+              <Entry Granul="Peak" Value="0.0" Magnitude="20216.490201503122" />
+              <Entry Granul="Days" Value="1.0" Magnitude="7580.0" />
+            </DurationOutputList>
+          </Location>
+        </Event>
+      </Events>
+    </WaterYear>
+    <WaterYear WaterYearNum="38" DateStart="15 November 1967, 00:00" DateEnd="16 June 1968, 00:00" StratificationWeight="7.775212582458169E-4">
+      <Events>
+        <Event EventDate="10Mar1968" EventDateStart="28Feb1968, 00:00" EventDateEnd="22Mar1968, 00:00" EventDayOfYear="435" ShapeSetName="2020">
+          <Location Name="CCP1" LocType="HdWtr" DssFile="C:\example\HundredFootDamSimpleFRA_2023-08-10\runs\A1\HSBS1\realization 3\lifecycle 5\A1-HSBS1.dss" DssPath="//CCP1/FLOW//1DAY/C:000038|A1:HSBS1:HydroSampl-HSFC/" DurationGranul="Peak" DurationValue="0.0">
+            <Magnitude Days1="20783.024666252077" />
+            <DurationOutputList>
+              <Entry Granul="Peak" Value="0.0" Magnitude="20783.024666252077" />
+              <Entry Granul="Days" Value="1.0" Magnitude="19100.0" />
+            </DurationOutputList>
+          </Location>
+        </Event>
+      </Events>
+    </WaterYear>
+    <WaterYear WaterYearNum="39" DateStart="15 November 1968, 00:00" DateEnd="16 June 1969, 00:00" StratificationWeight="6.77192706349028E-4">
+      <Events>
+        <Event EventDate="08Jan1969" EventDateStart="28Dec1968, 00:00" EventDateEnd="24Jan1969, 00:00" EventDayOfYear="374" ShapeSetName="2006">
+          <Location Name="CCP1" LocType="HdWtr" DssFile="C:\example\HundredFootDamSimpleFRA_2023-08-10\runs\A1\HSBS1\realization 3\lifecycle 5\A1-HSBS1.dss" DssPath="//CCP1/FLOW//1DAY/C:000039|A1:HSBS1:HydroSampl-HSFC/" DurationGranul="Peak" DurationValue="0.0">
+            <Magnitude Days1="21594.976748669236" />
+            <DurationOutputList>
+              <Entry Granul="Peak" Value="0.0" Magnitude="21594.976748669236" />
+              <Entry Granul="Days" Value="1.0" Magnitude="6690.0" />
+            </DurationOutputList>
+          </Location>
+        </Event>
+      </Events>
+    </WaterYear>
+    <WaterYear WaterYearNum="40" DateStart="15 November 1969, 00:00" DateEnd="16 June 1970, 00:00" StratificationWeight="5.898101906137709E-4">
+      <Events>
+        <Event EventDate="16Mar1970" EventDateStart="08Mar1970, 00:00" EventDateEnd="09Apr1970, 00:00" EventDayOfYear="440" ShapeSetName="2017">
+          <Location Name="CCP1" LocType="HdWtr" DssFile="C:\example\HundredFootDamSimpleFRA_2023-08-10\runs\A1\HSBS1\realization 3\lifecycle 5\A1-HSBS1.dss" DssPath="//CCP1/FLOW//1DAY/C:000040|A1:HSBS1:HydroSampl-HSFC/" DurationGranul="Peak" DurationValue="0.0">
+            <Magnitude Days1="21982.37509809152" />
+            <DurationOutputList>
+              <Entry Granul="Peak" Value="0.0" Magnitude="21982.37509809152" />
+              <Entry Granul="Days" Value="1.0" Magnitude="7580.0" />
+            </DurationOutputList>
+          </Location>
+        </Event>
+      </Events>
+    </WaterYear>
+    <WaterYear WaterYearNum="41" DateStart="15 November 1970, 00:00" DateEnd="16 June 1971, 00:00" StratificationWeight="5.137032010096299E-4">
+      <Events>
+        <Event EventDate="07Apr1971" EventDateStart="30Mar1971, 00:00" EventDateEnd="01May1971, 00:00" EventDayOfYear="462" ShapeSetName="2017">
+          <Location Name="CCP1" LocType="HdWtr" DssFile="C:\example\HundredFootDamSimpleFRA_2023-08-10\runs\A1\HSBS1\realization 3\lifecycle 5\A1-HSBS1.dss" DssPath="//CCP1/FLOW//1DAY/C:000041|A1:HSBS1:HydroSampl-HSFC/" DurationGranul="Peak" DurationValue="0.0">
+            <Magnitude Days1="22306.315993136963" />
+            <DurationOutputList>
+              <Entry Granul="Peak" Value="0.0" Magnitude="22306.315993136963" />
+              <Entry Granul="Days" Value="1.0" Magnitude="7580.0" />
+            </DurationOutputList>
+          </Location>
+        </Event>
+      </Events>
+    </WaterYear>
+    <WaterYear WaterYearNum="42" DateStart="15 November 1971, 00:00" DateEnd="16 June 1972, 00:00" StratificationWeight="4.474167841233001E-4">
+      <Events>
+        <Event EventDate="04Feb1972" EventDateStart="27Jan1972, 00:00" EventDateEnd="28Feb1972, 00:00" EventDayOfYear="400" ShapeSetName="2017">
+          <Location Name="CCP1" LocType="HdWtr" DssFile="C:\example\HundredFootDamSimpleFRA_2023-08-10\runs\A1\HSBS1\realization 3\lifecycle 5\A1-HSBS1.dss" DssPath="//CCP1/FLOW//1DAY/C:000042|A1:HSBS1:HydroSampl-HSFC/" DurationGranul="Peak" DurationValue="0.0">
+            <Magnitude Days1="22640.126295995455" />
+            <DurationOutputList>
+              <Entry Granul="Peak" Value="0.0" Magnitude="22640.126295995455" />
+              <Entry Granul="Days" Value="1.0" Magnitude="7580.0" />
+            </DurationOutputList>
+          </Location>
+        </Event>
+      </Events>
+    </WaterYear>
+    <WaterYear WaterYearNum="43" DateStart="15 November 1972, 00:00" DateEnd="16 June 1973, 00:00" StratificationWeight="3.8968372850667343E-4">
+      <Events>
+        <Event EventDate="20Dec1972" EventDateStart="09Dec1972, 00:00" EventDateEnd="05Jan1973, 00:00" EventDayOfYear="355" ShapeSetName="2006">
+          <Location Name="CCP1" LocType="HdWtr" DssFile="C:\example\HundredFootDamSimpleFRA_2023-08-10\runs\A1\HSBS1\realization 3\lifecycle 5\A1-HSBS1.dss" DssPath="//CCP1/FLOW//1DAY/C:000043|A1:HSBS1:HydroSampl-HSFC/" DurationGranul="Peak" DurationValue="0.0">
+            <Magnitude Days1="23101.684818328788" />
+            <DurationOutputList>
+              <Entry Granul="Peak" Value="0.0" Magnitude="23101.684818328788" />
+              <Entry Granul="Days" Value="1.0" Magnitude="6690.0" />
+            </DurationOutputList>
+          </Location>
+        </Event>
+      </Events>
+    </WaterYear>
+    <WaterYear WaterYearNum="44" DateStart="15 November 1973, 00:00" DateEnd="16 June 1974, 00:00" StratificationWeight="3.394003391276046E-4">
+      <Events>
+        <Event EventDate="23Feb1974" EventDateStart="12Feb1974, 00:00" EventDateEnd="07Mar1974, 00:00" EventDayOfYear="419" ShapeSetName="2020">
+          <Location Name="CCP1" LocType="HdWtr" DssFile="C:\example\HundredFootDamSimpleFRA_2023-08-10\runs\A1\HSBS1\realization 3\lifecycle 5\A1-HSBS1.dss" DssPath="//CCP1/FLOW//1DAY/C:000044|A1:HSBS1:HydroSampl-HSFC/" DurationGranul="Peak" DurationValue="0.0">
+            <Magnitude Days1="23730.98542240223" />
+            <DurationOutputList>
+              <Entry Granul="Peak" Value="0.0" Magnitude="23730.98542240223" />
+              <Entry Granul="Days" Value="1.0" Magnitude="19100.0" />
+            </DurationOutputList>
+          </Location>
+        </Event>
+      </Events>
+    </WaterYear>
+    <WaterYear WaterYearNum="45" DateStart="15 November 1974, 00:00" DateEnd="16 June 1975, 00:00" StratificationWeight="2.9560533779893206E-4">
+      <Events>
+        <Event EventDate="01May1975" EventDateStart="20Apr1975, 00:00" EventDateEnd="17May1975, 00:00" EventDayOfYear="486" ShapeSetName="2006">
+          <Location Name="CCP1" LocType="HdWtr" DssFile="C:\example\HundredFootDamSimpleFRA_2023-08-10\runs\A1\HSBS1\realization 3\lifecycle 5\A1-HSBS1.dss" DssPath="//CCP1/FLOW//1DAY/C:000045|A1:HSBS1:HydroSampl-HSFC/" DurationGranul="Peak" DurationValue="0.0">
+            <Magnitude Days1="24435.392529619876" />
+            <DurationOutputList>
+              <Entry Granul="Peak" Value="0.0" Magnitude="24435.392529619876" />
+              <Entry Granul="Days" Value="1.0" Magnitude="6690.0" />
+            </DurationOutputList>
+          </Location>
+        </Event>
+      </Events>
+    </WaterYear>
+    <WaterYear WaterYearNum="46" DateStart="15 November 1975, 00:00" DateEnd="16 June 1976, 00:00" StratificationWeight="2.5746148621941245E-4">
+      <Events>
+        <Event EventDate="29Feb1976" EventDateStart="18Feb1976, 00:00" EventDateEnd="16Mar1976, 00:00" EventDayOfYear="425" ShapeSetName="2006">
+          <Location Name="CCP1" LocType="HdWtr" DssFile="C:\example\HundredFootDamSimpleFRA_2023-08-10\runs\A1\HSBS1\realization 3\lifecycle 5\A1-HSBS1.dss" DssPath="//CCP1/FLOW//1DAY/C:000046|A1:HSBS1:HydroSampl-HSFC/" DurationGranul="Peak" DurationValue="0.0">
+            <Magnitude Days1="24808.76551035437" />
+            <DurationOutputList>
+              <Entry Granul="Peak" Value="0.0" Magnitude="24808.76551035437" />
+              <Entry Granul="Days" Value="1.0" Magnitude="6690.0" />
+            </DurationOutputList>
+          </Location>
+        </Event>
+      </Events>
+    </WaterYear>
+    <WaterYear WaterYearNum="47" DateStart="15 November 1976, 00:00" DateEnd="16 June 1977, 00:00" StratificationWeight="2.2423958031325686E-4">
+      <Events>
+        <Event EventDate="07May1977" EventDateStart="26Apr1977, 00:00" EventDateEnd="23May1977, 00:00" EventDayOfYear="493" ShapeSetName="2006">
+          <Location Name="CCP1" LocType="HdWtr" DssFile="C:\example\HundredFootDamSimpleFRA_2023-08-10\runs\A1\HSBS1\realization 3\lifecycle 5\A1-HSBS1.dss" DssPath="//CCP1/FLOW//1DAY/C:000047|A1:HSBS1:HydroSampl-HSFC/" DurationGranul="Peak" DurationValue="0.0">
+            <Magnitude Days1="25133.97808610984" />
+            <DurationOutputList>
+              <Entry Granul="Peak" Value="0.0" Magnitude="25133.97808610984" />
+              <Entry Granul="Days" Value="1.0" Magnitude="6690.0" />
+            </DurationOutputList>
+          </Location>
+        </Event>
+      </Events>
+    </WaterYear>
+    <WaterYear WaterYearNum="48" DateStart="15 November 1977, 00:00" DateEnd="16 June 1978, 00:00" StratificationWeight="1.9530450987970127E-4">
+      <Events>
+        <Event EventDate="10May1978" EventDateStart="29Apr1978, 00:00" EventDateEnd="22May1978, 00:00" EventDayOfYear="495" ShapeSetName="2020">
+          <Location Name="CCP1" LocType="HdWtr" DssFile="C:\example\HundredFootDamSimpleFRA_2023-08-10\runs\A1\HSBS1\realization 3\lifecycle 5\A1-HSBS1.dss" DssPath="//CCP1/FLOW//1DAY/C:000048|A1:HSBS1:HydroSampl-HSFC/" DurationGranul="Peak" DurationValue="0.0">
+            <Magnitude Days1="25985.54875224894" />
+            <DurationOutputList>
+              <Entry Granul="Peak" Value="0.0" Magnitude="25985.54875224894" />
+              <Entry Granul="Days" Value="1.0" Magnitude="19100.0" />
+            </DurationOutputList>
+          </Location>
+        </Event>
+      </Events>
+    </WaterYear>
+    <WaterYear WaterYearNum="49" DateStart="15 November 1978, 00:00" DateEnd="16 June 1979, 00:00" StratificationWeight="1.7010311705956127E-4">
+      <Events>
+        <Event EventDate="16Dec1978" EventDateStart="05Dec1978, 00:00" EventDateEnd="01Jan1979, 00:00" EventDayOfYear="350" ShapeSetName="2006">
+          <Location Name="CCP1" LocType="HdWtr" DssFile="C:\example\HundredFootDamSimpleFRA_2023-08-10\runs\A1\HSBS1\realization 3\lifecycle 5\A1-HSBS1.dss" DssPath="//CCP1/FLOW//1DAY/C:000049|A1:HSBS1:HydroSampl-HSFC/" DurationGranul="Peak" DurationValue="0.0">
+            <Magnitude Days1="26393.46702571372" />
+            <DurationOutputList>
+              <Entry Granul="Peak" Value="0.0" Magnitude="26393.46702571372" />
+              <Entry Granul="Days" Value="1.0" Magnitude="6690.0" />
+            </DurationOutputList>
+          </Location>
+        </Event>
+      </Events>
+    </WaterYear>
+    <WaterYear WaterYearNum="50" DateStart="15 November 1979, 00:00" DateEnd="16 June 1980, 00:00" StratificationWeight="0.0011481536214968946">
+      <Events>
+        <Event EventDate="15May1980" EventDateStart="07May1980, 00:00" EventDateEnd="08Jun1980, 00:00" EventDayOfYear="501" ShapeSetName="2017">
+          <Location Name="CCP1" LocType="HdWtr" DssFile="C:\example\HundredFootDamSimpleFRA_2023-08-10\runs\A1\HSBS1\realization 3\lifecycle 5\A1-HSBS1.dss" DssPath="//CCP1/FLOW//1DAY/C:000050|A1:HSBS1:HydroSampl-HSFC/" DurationGranul="Peak" DurationValue="0.0">
+            <Magnitude Days1="29427.47471550283" />
+            <DurationOutputList>
+              <Entry Granul="Peak" Value="0.0" Magnitude="29427.47471550283" />
+              <Entry Granul="Days" Value="1.0" Magnitude="7580.0" />
+            </DurationOutputList>
+          </Location>
+        </Event>
+      </Events>
+    </WaterYear>
+  </WaterYears>
+</HSLifecycle>
+

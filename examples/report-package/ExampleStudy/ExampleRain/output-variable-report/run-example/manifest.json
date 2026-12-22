@@ -1,0 +1,121 @@
+{
+  "archive_schema_version": 3,
+  "artifacts": {
+    "report": "report.html",
+    "sources": [
+      "sources/simulation/ExampleRain.simulation"
+    ]
+  },
+  "bundle": {
+    "algorithm": "sha256",
+    "fingerprint": "97b4fc4a89ccac7a1197601b0428e97ab41e6724b9b8da2e30a42e9b8895b092",
+    "scope": "report-bundle-v2"
+  },
+  "captured_at": "2026-12-17T00:31:08.215934+00:00",
+  "coverage": {
+    "configured_lifecycles": 40,
+    "configured_realizations": 10,
+    "event_count": 0,
+    "frequency_declared_outputs": 3,
+    "frequency_expected_records": 33,
+    "frequency_incomplete_records": 0,
+    "frequency_invalid_declarations": 0,
+    "frequency_invalid_records": 0,
+    "frequency_missing_records": 0,
+    "frequency_point_rows": 396,
+    "frequency_present_records": 33,
+    "output_variable_cell_rows": 400,
+    "output_variable_declared_outputs": 1,
+    "output_variable_expected_records": 10,
+    "output_variable_incomplete_records": 2,
+    "output_variable_invalid_declarations": 0,
+    "output_variable_invalid_records": 0,
+    "output_variable_missing_cells": 2,
+    "output_variable_missing_records": 0,
+    "output_variable_present_records": 10,
+    "present_lifecycles": 40,
+    "present_realizations": 10
+  },
+  "limitations": [
+    "The aggregate DSS is fingerprinted but is not copied into the archive.",
+    "Output Variable cells are reported without HSX event enrichment.",
+    "Frequency curves retain native grids; convergence quantiles use documented z-space interpolation without extrapolation."
+  ],
+  "model_state": {
+    "algorithm": "sha256",
+    "fingerprint": "4dfc8eab67490d91b86e24bc1fed91d9a3bd17cf2be0200bf5b12d5453085aa9",
+    "scope": "simulation-configuration-v1"
+  },
+  "quality": {
+    "errors": 2,
+    "findings": [
+      {
+        "code": "output-variable-value-missing",
+        "family": "output_variable",
+        "message": "Output 'Example Dam-Pool OUT 1HOUR', realization 3, lifecycle 'lifecycle 10', event 7 contains HEC-DSS no-data; the realization is incomplete. Rerun realization 3 to obtain complete output.",
+        "output_name": "Example Dam-Pool OUT 1HOUR",
+        "owner_name": "ExampleReservoir",
+        "owner_program": "ResSim",
+        "realization_number": 3,
+        "severity": "error",
+        "source_pathname": "/ExampleRain/ResSim-ExampleReservoir/Event-Flow/Output Variable/Example Dam-Pool OUT 1HOUR/C:000002|Existing Conditions:ExampleRain/"
+      },
+      {
+        "code": "output-variable-value-missing",
+        "family": "output_variable",
+        "message": "Output 'Example Dam-Pool OUT 1HOUR', realization 8, lifecycle 'lifecycle 32', event 4 contains HEC-DSS no-data; the realization is incomplete. Rerun realization 8 to obtain complete output.",
+        "output_name": "Example Dam-Pool OUT 1HOUR",
+        "owner_name": "ExampleReservoir",
+        "owner_program": "ResSim",
+        "realization_number": 8,
+        "severity": "error",
+        "source_pathname": "/ExampleRain/ResSim-ExampleReservoir/Event-Flow/Output Variable/Example Dam-Pool OUT 1HOUR/C:000007|Existing Conditions:ExampleRain/"
+      }
+    ],
+    "information": 0,
+    "is_valid": false,
+    "warnings": 0
+  },
+  "report": {
+    "id": "output-variable-report",
+    "renderer_revision": 8,
+    "schema_version": 1,
+    "title": "Output Variable Report"
+  },
+  "run_root": "C:\\example\\wat-fra-report\\ExampleStudy\\runs\\Existing Conditions\\ExampleRain",
+  "simulation": "ExampleRain",
+  "sources": [
+    {
+      "archived_path": "sources/simulation/ExampleRain.simulation",
+      "exists": true,
+      "logical_path": "simulation/ExampleRain.simulation",
+      "modified_at": "2026-12-17T00:27:32.131382+00:00",
+      "original_path": "C:\\example\\wat-fra-report\\ExampleStudy\\wat\\sims\\ExampleRain.simulation",
+      "role": "simulation_configuration",
+      "sha256": "66899fa030e0a2c232a17b703f6c559888faa3f75c648b99725d52e5feb7711a",
+      "size": 2313
+    },
+    {
+      "exists": true,
+      "logical_path": "aggregate-dss/ExampleRain.dss",
+      "modified_at": "2026-12-17T00:27:52.518337+00:00",
+      "original_path": "C:\\example\\wat-fra-report\\ExampleStudy\\runs\\Existing Conditions\\ExampleRain\\ExampleRain.dss",
+      "role": "aggregate_dss_results",
+      "sha256": "f495dbf29dc818e6fa8624b0d8bd4be828e03c7d19825c722e324c946621b351",
+      "size": 215264
+    }
+  ],
+  "state": {
+    "algorithm": "sha256",
+    "fingerprint": "a3f6b4a4da2400ff13bd278bfae483690bf41269dc3d0e321e18fda3050c9446",
+    "scope": "configuration-and-results-v1"
+  },
+  "study": {
+    "name": "ExampleStudy",
+    "original_path": "C:\\example\\wat-fra-report\\ExampleStudy"
+  },
+  "tool": {
+    "name": "wat-fra-report",
+    "version": "0.1.0"
+  }
+}

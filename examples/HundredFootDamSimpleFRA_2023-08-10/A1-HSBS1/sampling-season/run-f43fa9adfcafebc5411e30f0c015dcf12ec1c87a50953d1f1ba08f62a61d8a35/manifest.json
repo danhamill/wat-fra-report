@@ -1,0 +1,182 @@
+{
+  "archive_schema_version": 3,
+  "artifacts": {
+    "report": "report.html",
+    "sources": []
+  },
+  "bundle": {
+    "algorithm": "sha256",
+    "fingerprint": "f43fa9adfcafebc5411e30f0c015dcf12ec1c87a50953d1f1ba08f62a61d8a35",
+    "scope": "report-bundle-v3"
+  },
+  "captured_at": "2026-12-21T21:20:54.465057+00:00",
+  "coverage": {
+    "complete_lifecycles": 10,
+    "configured_lifecycles": 10,
+    "configured_realizations": 5,
+    "event_count": 500,
+    "hsx_files": 10,
+    "present_lifecycles": 10,
+    "present_realizations": 5
+  },
+  "limitations": [
+    "Raw HSX files are fingerprinted but are not copied into this archive.",
+    "Event exceedance probability is outside this report because HSX does not contain it.",
+    "Example export: source paths start at the study folder, and raw source copies are omitted. Fingerprints identify the original capture."
+  ],
+  "model_state": {
+    "algorithm": "sha256",
+    "fingerprint": "c8167df92bba29af700b817995874c6248e8a8f98b3e0c59d3e8bafb7173402d",
+    "scope": "simulation-configuration-v1"
+  },
+  "quality": {
+    "errors": 0,
+    "findings": [],
+    "information": 0,
+    "is_valid": true,
+    "warnings": 0
+  },
+  "report": {
+    "id": "sampling-season",
+    "renderer_revision": 25,
+    "schema_version": 1,
+    "title": "Sampling Season Report"
+  },
+  "run_root": "HundredFootDamSimpleFRA_2023-08-10\\runs\\A1\\HSBS1",
+  "simulation": "A1-HSBS1",
+  "sources": [
+    {
+      "archived_path": null,
+      "exists": true,
+      "logical_path": "simulation/A1-HSBS1.simulation",
+      "modified_at": "2026-12-21T17:42:03.646104+00:00",
+      "original_path": "HundredFootDamSimpleFRA_2023-08-10\\wat\\sims\\A1-HSBS1.simulation",
+      "role": "simulation_configuration",
+      "sha256": "40b76dc7549c6f16e706f8bd930e18c27e3881e32c2924dc87dbe21465d38d90",
+      "size": 15124
+    },
+    {
+      "archived_path": null,
+      "exists": true,
+      "logical_path": "sampler/HSFC.hs",
+      "modified_at": "2026-12-21T17:40:53.127639+00:00",
+      "original_path": "HundredFootDamSimpleFRA_2023-08-10\\hs\\HSFC.hs",
+      "role": "hydrologic_sampler_configuration",
+      "sha256": "29b6a31fe93710332992de5b3b0554854a0c5464ac1358c809bba18e755e0836",
+      "size": 14633
+    },
+    {
+      "archived_path": null,
+      "exists": true,
+      "logical_path": "realization/1/lifecycle/1/A1-HSBS1.hsx",
+      "modified_at": "2026-12-21T17:37:10.845692+00:00",
+      "original_path": "HundredFootDamSimpleFRA_2023-08-10\\runs\\A1\\HSBS1\\realization 1\\lifecycle 1\\Hydrologic Sampling\\A1-HSBS1.hsx",
+      "role": "sampling_season_result",
+      "sha256": "fc1adff30808044a7d8693597cbf00f684aec5be39f56a600fb646ebde605c3f",
+      "size": 53110
+    },
+    {
+      "archived_path": null,
+      "exists": true,
+      "logical_path": "realization/1/lifecycle/2/A1-HSBS1.hsx",
+      "modified_at": "2026-12-21T17:37:33.198212+00:00",
+      "original_path": "HundredFootDamSimpleFRA_2023-08-10\\runs\\A1\\HSBS1\\realization 1\\lifecycle 2\\Hydrologic Sampling\\A1-HSBS1.hsx",
+      "role": "sampling_season_result",
+      "sha256": "c1fdf5a4ea1e1f129c0bececd64a3ab311189157086ebf4e134c5b36dbbd24d2",
+      "size": 53157
+    },
+    {
+      "archived_path": null,
+      "exists": true,
+      "logical_path": "realization/2/lifecycle/3/A1-HSBS1.hsx",
+      "modified_at": "2026-12-21T17:37:56.410532+00:00",
+      "original_path": "HundredFootDamSimpleFRA_2023-08-10\\runs\\A1\\HSBS1\\realization 2\\lifecycle 3\\Hydrologic Sampling\\A1-HSBS1.hsx",
+      "role": "sampling_season_result",
+      "sha256": "8da222bd901c6d5035e2eaaa15baf7ccdedd4a6550f55c693863c7163a335631",
+      "size": 53164
+    },
+    {
+      "archived_path": null,
+      "exists": true,
+      "logical_path": "realization/2/lifecycle/4/A1-HSBS1.hsx",
+      "modified_at": "2026-12-21T17:38:22.916484+00:00",
+      "original_path": "HundredFootDamSimpleFRA_2023-08-10\\runs\\A1\\HSBS1\\realization 2\\lifecycle 4\\Hydrologic Sampling\\A1-HSBS1.hsx",
+      "role": "sampling_season_result",
+      "sha256": "26ce962182fd997d9eefdb27c7195f0e42b536db9e63f1a20e1f22fcd6e64d75",
+      "size": 53187
+    },
+    {
+      "archived_path": null,
+      "exists": true,
+      "logical_path": "realization/3/lifecycle/5/A1-HSBS1.hsx",
+      "modified_at": "2026-12-21T17:38:48.187755+00:00",
+      "original_path": "HundredFootDamSimpleFRA_2023-08-10\\runs\\A1\\HSBS1\\realization 3\\lifecycle 5\\Hydrologic Sampling\\A1-HSBS1.hsx",
+      "role": "sampling_season_result",
+      "sha256": "b4ffe923947281d74cd7d59e1f43bb66f3517b5b53a5c16d0ac6eae4111260e0",
+      "size": 53136
+    },
+    {
+      "archived_path": null,
+      "exists": true,
+      "logical_path": "realization/3/lifecycle/6/A1-HSBS1.hsx",
+      "modified_at": "2026-12-21T17:39:09.952229+00:00",
+      "original_path": "HundredFootDamSimpleFRA_2023-08-10\\runs\\A1\\HSBS1\\realization 3\\lifecycle 6\\Hydrologic Sampling\\A1-HSBS1.hsx",
+      "role": "sampling_season_result",
+      "sha256": "50e0d0d83e065afddae699ec5cb3021260da210a3de64742621803cc32758f3b",
+      "size": 53111
+    },
+    {
+      "archived_path": null,
+      "exists": true,
+      "logical_path": "realization/4/lifecycle/7/A1-HSBS1.hsx",
+      "modified_at": "2026-12-21T17:39:31.557669+00:00",
+      "original_path": "HundredFootDamSimpleFRA_2023-08-10\\runs\\A1\\HSBS1\\realization 4\\lifecycle 7\\Hydrologic Sampling\\A1-HSBS1.hsx",
+      "role": "sampling_season_result",
+      "sha256": "34e2fe25bed0f48f7aa7bc9420c9dc89901e8e58dba5cda13baa280afb6db78d",
+      "size": 53214
+    },
+    {
+      "archived_path": null,
+      "exists": true,
+      "logical_path": "realization/4/lifecycle/8/A1-HSBS1.hsx",
+      "modified_at": "2026-12-21T17:39:58.652849+00:00",
+      "original_path": "HundredFootDamSimpleFRA_2023-08-10\\runs\\A1\\HSBS1\\realization 4\\lifecycle 8\\Hydrologic Sampling\\A1-HSBS1.hsx",
+      "role": "sampling_season_result",
+      "sha256": "3630a544deb9db6816667cd89fc6cd2a0572649c7e1d29dca940f7369e1f8541",
+      "size": 53192
+    },
+    {
+      "archived_path": null,
+      "exists": true,
+      "logical_path": "realization/5/lifecycle/9/A1-HSBS1.hsx",
+      "modified_at": "2026-12-21T17:40:25.765704+00:00",
+      "original_path": "HundredFootDamSimpleFRA_2023-08-10\\runs\\A1\\HSBS1\\realization 5\\lifecycle 9\\Hydrologic Sampling\\A1-HSBS1.hsx",
+      "role": "sampling_season_result",
+      "sha256": "129f2baae4fead7770f37b9cd5c772c8f30217f984f7bccd39c7079711360f1f",
+      "size": 53187
+    },
+    {
+      "archived_path": null,
+      "exists": true,
+      "logical_path": "realization/5/lifecycle/10/A1-HSBS1.hsx",
+      "modified_at": "2026-12-21T17:40:53.210876+00:00",
+      "original_path": "HundredFootDamSimpleFRA_2023-08-10\\runs\\A1\\HSBS1\\realization 5\\lifecycle 10\\Hydrologic Sampling\\A1-HSBS1.hsx",
+      "role": "sampling_season_result",
+      "sha256": "ccd47b30eef7e6b6fecd2f925d6ddb8709710786f4c3cb28aaf0273142367fc4",
+      "size": 53235
+    }
+  ],
+  "state": {
+    "algorithm": "sha256",
+    "fingerprint": "7f8c44d7f64fcfd27b9a290d30011cc53f2f88e11373754097c8f5e14dea0dbf",
+    "scope": "configuration-and-results-v1"
+  },
+  "study": {
+    "name": "HundredFootDamSimpleFRA_2023-08-10",
+    "original_path": "HundredFootDamSimpleFRA_2023-08-10"
+  },
+  "tool": {
+    "name": "wat-fra-report",
+    "version": "0.1.0"
+  }
+}

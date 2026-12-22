@@ -1,0 +1,20 @@
+<WatSimulation SimulationName="ExampleRain" Description="Compact synthetic 10-realization report example" FPart="Existing Conditions:ExampleRain" HasComputed="true" ComputeError="false" NumRealizations="10" NumLifeCycles="40" YearsInRealization="40">
+  <ModelAlternatives>
+    <ModelAlternative Program="ResSim" Name="ExampleReservoir" File="rss/ExampleReservoir.rss">
+      <FrequencyOutputVariables>
+        <DSSOutput1 Name="Example Dam-Pool Elev 1HOUR" Units="ft" pdcFileName="runs/Existing Conditions/ExampleRain/ExampleRain.dss" pdcDSSPath="/ExampleRain/ResSim-ExampleReservoir/Probability-Elev/Frequency/Example Dam-Pool Elev 1HOUR/C:000000|Existing Conditions:ExampleRain/" pdcXParam="Probability" pdcXUnits="Exceedance" pdcYParam="Elev" pdcYUnits="ft" pdcYType="Linear" />
+        <DSSOutput2 Name="Example Dam-Pool OUT 1HOUR" Units="cfs" pdcFileName="runs/Existing Conditions/ExampleRain/ExampleRain.dss" pdcDSSPath="/ExampleRain/ResSim-ExampleReservoir/Probability-Flow/Frequency/Example Dam-Pool OUT 1HOUR/C:000000|Existing Conditions:ExampleRain/" pdcXParam="Probability" pdcXUnits="Exceedance" pdcYParam="Flow" pdcYUnits="cfs" pdcYType="Log" />
+      </FrequencyOutputVariables>
+      <OutputVariables>
+        <DSSOutput0 Name="Example Dam-Pool OUT 1HOUR" Units="cfs" pdcFileName="runs/Existing Conditions/ExampleRain/ExampleRain.dss" pdcDSSPath="/ExampleRain/ResSim-ExampleReservoir/Event-Flow/Output Variable/Example Dam-Pool OUT 1HOUR/C:000000|Existing Conditions:ExampleRain/" pdcXParam="Event" pdcYParam="Flow" pdcYUnits="cfs" pdcYType="Flow" />
+      </OutputVariables>
+    </ModelAlternative>
+  </ModelAlternatives>
+  <HydrologicEventAlt>
+    <ModelAlternative Program="Hydrologic Sampling" Name="ExampleRain" File="hs/ExampleRain.hs">
+      <FrequencyOutputVariables>
+        <DSSOutput0 Name="Example Basin Inflow - AVG 1 DAY MAX" Units="cfs" pdcFileName="runs/Existing Conditions/ExampleRain/ExampleRain.dss" pdcDSSPath="/ExampleRain/Hydrologic Sampling-ExampleRain/Probability-Flow/Frequency/Example Basin Inflow - AVG 1 DAY MAX/C:000000|Existing Conditions:ExampleRain/" pdcXParam="Probability" pdcXUnits="Exceedance" pdcYParam="Flow" pdcYUnits="cfs" pdcYType="Log" />
+      </FrequencyOutputVariables>
+    </ModelAlternative>
+  </HydrologicEventAlt>
+</WatSimulation>

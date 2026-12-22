@@ -1,0 +1,458 @@
+{
+  "archive_schema_version": 3,
+  "artifacts": {
+    "report": "report.html",
+    "sources": [
+      "sources/simulation/ExampleRain.simulation",
+      "sources/sampler/ExampleRain.hs"
+    ]
+  },
+  "bundle": {
+    "algorithm": "sha256",
+    "fingerprint": "721084e3027f12fc2f174b774e5cc2ab9b5caecf9ae0a3e823a7cc45640846af",
+    "scope": "report-bundle-v2"
+  },
+  "captured_at": "2026-12-17T00:31:07.845717+00:00",
+  "coverage": {
+    "complete_lifecycles": 40,
+    "configured_lifecycles": 40,
+    "configured_realizations": 10,
+    "event_count": 120,
+    "hsr_files": 40,
+    "present_lifecycles": 40,
+    "present_realizations": 10
+  },
+  "limitations": [
+    "Raw HSR files are fingerprinted but are not copied into this archive.",
+    "This archive describes hydrologic-sampling state consumed by wat-fra-report, not every HEC-WAT model input."
+  ],
+  "model_state": {
+    "algorithm": "sha256",
+    "fingerprint": "4dfc8eab67490d91b86e24bc1fed91d9a3bd17cf2be0200bf5b12d5453085aa9",
+    "scope": "simulation-configuration-v1"
+  },
+  "quality": {
+    "errors": 0,
+    "findings": [
+      {
+        "code": "all-present-lifecycles-complete",
+        "lifecycle": null,
+        "message": "All 40 present lifecycles are complete",
+        "realization": null,
+        "severity": "information",
+        "source": {
+          "attribute": null,
+          "element": null,
+          "line": null,
+          "path": "C:\\example\\wat-fra-report\\ExampleStudy\\runs\\Existing Conditions\\ExampleRain"
+        }
+      }
+    ],
+    "information": 1,
+    "is_valid": true,
+    "warnings": 0
+  },
+  "report": {
+    "id": "hydrologic-sampler-statistics",
+    "renderer_revision": 1,
+    "schema_version": 1,
+    "title": "Hydrologic Sampler Statistics Report"
+  },
+  "run_root": "C:\\example\\wat-fra-report\\ExampleStudy\\runs\\Existing Conditions\\ExampleRain",
+  "simulation": "ExampleRain",
+  "sources": [
+    {
+      "archived_path": "sources/simulation/ExampleRain.simulation",
+      "exists": true,
+      "logical_path": "simulation/ExampleRain.simulation",
+      "modified_at": "2026-12-17T00:27:32.131382+00:00",
+      "original_path": "C:\\example\\wat-fra-report\\ExampleStudy\\wat\\sims\\ExampleRain.simulation",
+      "role": "simulation_configuration",
+      "sha256": "66899fa030e0a2c232a17b703f6c559888faa3f75c648b99725d52e5feb7711a",
+      "size": 2313
+    },
+    {
+      "archived_path": "sources/sampler/ExampleRain.hs",
+      "exists": true,
+      "logical_path": "sampler/ExampleRain.hs",
+      "modified_at": "2026-12-17T00:30:56.683608+00:00",
+      "original_path": "C:\\example\\wat-fra-report\\ExampleStudy\\hs\\ExampleRain.hs",
+      "role": "hydrologic_sampler_configuration",
+      "sha256": "03852ae19144aa5f1015f5db937264a8714424e95f7abf3a894e3f45b3f50e68",
+      "size": 1874
+    },
+    {
+      "exists": true,
+      "logical_path": "realization/1/lifecycle/1/ExampleRain.hsr",
+      "modified_at": "2026-12-17T00:30:56.683608+00:00",
+      "original_path": "C:\\example\\wat-fra-report\\ExampleStudy\\runs\\Existing Conditions\\ExampleRain\\realization 1\\lifecycle 1\\Hydrologic Sampling\\ExampleRain.hsr",
+      "role": "realized_sampling_result",
+      "sha256": "5c847c792e1bd8a10f363b6112767b02adffd832e73c01449a64a9d601ef4bf1",
+      "size": 1991
+    },
+    {
+      "exists": true,
+      "logical_path": "realization/1/lifecycle/2/ExampleRain.hsr",
+      "modified_at": "2026-12-17T00:30:56.685793+00:00",
+      "original_path": "C:\\example\\wat-fra-report\\ExampleStudy\\runs\\Existing Conditions\\ExampleRain\\realization 1\\lifecycle 2\\Hydrologic Sampling\\ExampleRain.hsr",
+      "role": "realized_sampling_result",
+      "sha256": "b799e7f901f311cab4e6f56a208a45555a098a88062fdba7244c05db6ae18bd9",
+      "size": 1991
+    },
+    {
+      "exists": true,
+      "logical_path": "realization/1/lifecycle/3/ExampleRain.hsr",
+      "modified_at": "2026-12-17T00:30:56.688047+00:00",
+      "original_path": "C:\\example\\wat-fra-report\\ExampleStudy\\runs\\Existing Conditions\\ExampleRain\\realization 1\\lifecycle 3\\Hydrologic Sampling\\ExampleRain.hsr",
+      "role": "realized_sampling_result",
+      "sha256": "a171c4c63dd8f2b49d9d5baf0fd5c658bcaa4ec1c1bc7bf31e5d898ab8b4dbab",
+      "size": 1991
+    },
+    {
+      "exists": true,
+      "logical_path": "realization/1/lifecycle/4/ExampleRain.hsr",
+      "modified_at": "2026-12-17T00:30:56.690228+00:00",
+      "original_path": "C:\\example\\wat-fra-report\\ExampleStudy\\runs\\Existing Conditions\\ExampleRain\\realization 1\\lifecycle 4\\Hydrologic Sampling\\ExampleRain.hsr",
+      "role": "realized_sampling_result",
+      "sha256": "e8416a28a865d61035211b8d577b44241a3ec066943c9aef73531a6cd35261c6",
+      "size": 1991
+    },
+    {
+      "exists": true,
+      "logical_path": "realization/2/lifecycle/5/ExampleRain.hsr",
+      "modified_at": "2026-12-17T00:30:56.692405+00:00",
+      "original_path": "C:\\example\\wat-fra-report\\ExampleStudy\\runs\\Existing Conditions\\ExampleRain\\realization 2\\lifecycle 5\\Hydrologic Sampling\\ExampleRain.hsr",
+      "role": "realized_sampling_result",
+      "sha256": "7ff9aca584f46afca04027127335ce5806ef200575ccf115b3fbccdc12b2f5f9",
+      "size": 1991
+    },
+    {
+      "exists": true,
+      "logical_path": "realization/2/lifecycle/6/ExampleRain.hsr",
+      "modified_at": "2026-12-17T00:30:56.692405+00:00",
+      "original_path": "C:\\example\\wat-fra-report\\ExampleStudy\\runs\\Existing Conditions\\ExampleRain\\realization 2\\lifecycle 6\\Hydrologic Sampling\\ExampleRain.hsr",
+      "role": "realized_sampling_result",
+      "sha256": "cb14bfcee5686b9c924509a5aa9e43484d4174413a4a9110b48ac7aba67f7485",
+      "size": 1991
+    },
+    {
+      "exists": true,
+      "logical_path": "realization/2/lifecycle/7/ExampleRain.hsr",
+      "modified_at": "2026-12-17T00:30:56.694747+00:00",
+      "original_path": "C:\\example\\wat-fra-report\\ExampleStudy\\runs\\Existing Conditions\\ExampleRain\\realization 2\\lifecycle 7\\Hydrologic Sampling\\ExampleRain.hsr",
+      "role": "realized_sampling_result",
+      "sha256": "88ceb18336dabcdfb8272484d2caeae6fbf344d444e40c47a1f874b40ff50951",
+      "size": 1991
+    },
+    {
+      "exists": true,
+      "logical_path": "realization/2/lifecycle/8/ExampleRain.hsr",
+      "modified_at": "2026-12-17T00:30:56.696897+00:00",
+      "original_path": "C:\\example\\wat-fra-report\\ExampleStudy\\runs\\Existing Conditions\\ExampleRain\\realization 2\\lifecycle 8\\Hydrologic Sampling\\ExampleRain.hsr",
+      "role": "realized_sampling_result",
+      "sha256": "9f46304bfe86926f4dc5397c92b556a88db6da9ee48e3511255251f736ae1820",
+      "size": 1991
+    },
+    {
+      "exists": true,
+      "logical_path": "realization/3/lifecycle/9/ExampleRain.hsr",
+      "modified_at": "2026-12-17T00:30:56.699068+00:00",
+      "original_path": "C:\\example\\wat-fra-report\\ExampleStudy\\runs\\Existing Conditions\\ExampleRain\\realization 3\\lifecycle 9\\Hydrologic Sampling\\ExampleRain.hsr",
+      "role": "realized_sampling_result",
+      "sha256": "d5066a39a49510950fd0c7c86cdb7119f3c461411b692708d8ee876968427fc4",
+      "size": 1991
+    },
+    {
+      "exists": true,
+      "logical_path": "realization/3/lifecycle/10/ExampleRain.hsr",
+      "modified_at": "2026-12-17T00:30:56.701260+00:00",
+      "original_path": "C:\\example\\wat-fra-report\\ExampleStudy\\runs\\Existing Conditions\\ExampleRain\\realization 3\\lifecycle 10\\Hydrologic Sampling\\ExampleRain.hsr",
+      "role": "realized_sampling_result",
+      "sha256": "b253afa1469cb5564cf8d16a4c461177493ad980f4844fff78448c5bec09bfb2",
+      "size": 1991
+    },
+    {
+      "exists": true,
+      "logical_path": "realization/3/lifecycle/11/ExampleRain.hsr",
+      "modified_at": "2026-12-17T00:30:56.703436+00:00",
+      "original_path": "C:\\example\\wat-fra-report\\ExampleStudy\\runs\\Existing Conditions\\ExampleRain\\realization 3\\lifecycle 11\\Hydrologic Sampling\\ExampleRain.hsr",
+      "role": "realized_sampling_result",
+      "sha256": "e924a5009cb954ec91fe22185212a8da035b9e454676d2e2df93c261a4c220a5",
+      "size": 1991
+    },
+    {
+      "exists": true,
+      "logical_path": "realization/3/lifecycle/12/ExampleRain.hsr",
+      "modified_at": "2026-12-17T00:30:56.705637+00:00",
+      "original_path": "C:\\example\\wat-fra-report\\ExampleStudy\\runs\\Existing Conditions\\ExampleRain\\realization 3\\lifecycle 12\\Hydrologic Sampling\\ExampleRain.hsr",
+      "role": "realized_sampling_result",
+      "sha256": "207048d66ff297a43e4974c3c7e56b081ff63bf210d4c07919a86f0519e26944",
+      "size": 1991
+    },
+    {
+      "exists": true,
+      "logical_path": "realization/4/lifecycle/13/ExampleRain.hsr",
+      "modified_at": "2026-12-17T00:30:56.705637+00:00",
+      "original_path": "C:\\example\\wat-fra-report\\ExampleStudy\\runs\\Existing Conditions\\ExampleRain\\realization 4\\lifecycle 13\\Hydrologic Sampling\\ExampleRain.hsr",
+      "role": "realized_sampling_result",
+      "sha256": "2b5fcf12bf99ec4fcc4681bc10481a5f4e08e2ba180fe75398b752600ecd0312",
+      "size": 1991
+    },
+    {
+      "exists": true,
+      "logical_path": "realization/4/lifecycle/14/ExampleRain.hsr",
+      "modified_at": "2026-12-17T00:30:56.707817+00:00",
+      "original_path": "C:\\example\\wat-fra-report\\ExampleStudy\\runs\\Existing Conditions\\ExampleRain\\realization 4\\lifecycle 14\\Hydrologic Sampling\\ExampleRain.hsr",
+      "role": "realized_sampling_result",
+      "sha256": "3048e44819e16ea4f624155a1b73374c4e985aeffd8da4652c1958947a38e8d4",
+      "size": 1991
+    },
+    {
+      "exists": true,
+      "logical_path": "realization/4/lifecycle/15/ExampleRain.hsr",
+      "modified_at": "2026-12-17T00:30:56.709980+00:00",
+      "original_path": "C:\\example\\wat-fra-report\\ExampleStudy\\runs\\Existing Conditions\\ExampleRain\\realization 4\\lifecycle 15\\Hydrologic Sampling\\ExampleRain.hsr",
+      "role": "realized_sampling_result",
+      "sha256": "1a9bebd77e7a5b8ead632122ca9860539c57ec93fb90ae51983c621850628cac",
+      "size": 1991
+    },
+    {
+      "exists": true,
+      "logical_path": "realization/4/lifecycle/16/ExampleRain.hsr",
+      "modified_at": "2026-12-17T00:30:56.712271+00:00",
+      "original_path": "C:\\example\\wat-fra-report\\ExampleStudy\\runs\\Existing Conditions\\ExampleRain\\realization 4\\lifecycle 16\\Hydrologic Sampling\\ExampleRain.hsr",
+      "role": "realized_sampling_result",
+      "sha256": "4f7d98b87dadb5d213c6116d7cdf11908f8753ba3c885fbb868c0896c01b03d6",
+      "size": 1991
+    },
+    {
+      "exists": true,
+      "logical_path": "realization/5/lifecycle/17/ExampleRain.hsr",
+      "modified_at": "2026-12-17T00:30:56.714445+00:00",
+      "original_path": "C:\\example\\wat-fra-report\\ExampleStudy\\runs\\Existing Conditions\\ExampleRain\\realization 5\\lifecycle 17\\Hydrologic Sampling\\ExampleRain.hsr",
+      "role": "realized_sampling_result",
+      "sha256": "c8421c9d2de8873aae476b15cc090e53b6fea794a81eb880a7dd1f2bd170da62",
+      "size": 1991
+    },
+    {
+      "exists": true,
+      "logical_path": "realization/5/lifecycle/18/ExampleRain.hsr",
+      "modified_at": "2026-12-17T00:30:56.716616+00:00",
+      "original_path": "C:\\example\\wat-fra-report\\ExampleStudy\\runs\\Existing Conditions\\ExampleRain\\realization 5\\lifecycle 18\\Hydrologic Sampling\\ExampleRain.hsr",
+      "role": "realized_sampling_result",
+      "sha256": "d294f296fe88c341e2f8a345764bddcba8be749d846e84f1660a5a004e9388ea",
+      "size": 1991
+    },
+    {
+      "exists": true,
+      "logical_path": "realization/5/lifecycle/19/ExampleRain.hsr",
+      "modified_at": "2026-12-17T00:30:56.716616+00:00",
+      "original_path": "C:\\example\\wat-fra-report\\ExampleStudy\\runs\\Existing Conditions\\ExampleRain\\realization 5\\lifecycle 19\\Hydrologic Sampling\\ExampleRain.hsr",
+      "role": "realized_sampling_result",
+      "sha256": "7a958921d73e5d21937344172d8687be308a2d63dc3757a4860cd5fa761da7be",
+      "size": 1991
+    },
+    {
+      "exists": true,
+      "logical_path": "realization/5/lifecycle/20/ExampleRain.hsr",
+      "modified_at": "2026-12-17T00:30:56.718850+00:00",
+      "original_path": "C:\\example\\wat-fra-report\\ExampleStudy\\runs\\Existing Conditions\\ExampleRain\\realization 5\\lifecycle 20\\Hydrologic Sampling\\ExampleRain.hsr",
+      "role": "realized_sampling_result",
+      "sha256": "a55348f19bb9a26ffc815149858c4cc505ffe5a1994470306b0a1a959a3f65fd",
+      "size": 1991
+    },
+    {
+      "exists": true,
+      "logical_path": "realization/6/lifecycle/21/ExampleRain.hsr",
+      "modified_at": "2026-12-17T00:30:56.721008+00:00",
+      "original_path": "C:\\example\\wat-fra-report\\ExampleStudy\\runs\\Existing Conditions\\ExampleRain\\realization 6\\lifecycle 21\\Hydrologic Sampling\\ExampleRain.hsr",
+      "role": "realized_sampling_result",
+      "sha256": "89d2b8b86205f49b49e7a4597b3d374776dd8f4f0a0bacae5d99768bc79ca228",
+      "size": 1991
+    },
+    {
+      "exists": true,
+      "logical_path": "realization/6/lifecycle/22/ExampleRain.hsr",
+      "modified_at": "2026-12-17T00:30:56.723181+00:00",
+      "original_path": "C:\\example\\wat-fra-report\\ExampleStudy\\runs\\Existing Conditions\\ExampleRain\\realization 6\\lifecycle 22\\Hydrologic Sampling\\ExampleRain.hsr",
+      "role": "realized_sampling_result",
+      "sha256": "17640f3972ad28b9f9a4055f73d8545fc2d6e30f07caf490e334394689fedfe3",
+      "size": 1991
+    },
+    {
+      "exists": true,
+      "logical_path": "realization/6/lifecycle/23/ExampleRain.hsr",
+      "modified_at": "2026-12-17T00:30:56.725366+00:00",
+      "original_path": "C:\\example\\wat-fra-report\\ExampleStudy\\runs\\Existing Conditions\\ExampleRain\\realization 6\\lifecycle 23\\Hydrologic Sampling\\ExampleRain.hsr",
+      "role": "realized_sampling_result",
+      "sha256": "691bc5f8bc13d7dc717234de8635cd87a2ac60da3e7c15c26324c64c06ae6969",
+      "size": 1991
+    },
+    {
+      "exists": true,
+      "logical_path": "realization/6/lifecycle/24/ExampleRain.hsr",
+      "modified_at": "2026-12-17T00:30:56.727542+00:00",
+      "original_path": "C:\\example\\wat-fra-report\\ExampleStudy\\runs\\Existing Conditions\\ExampleRain\\realization 6\\lifecycle 24\\Hydrologic Sampling\\ExampleRain.hsr",
+      "role": "realized_sampling_result",
+      "sha256": "616eb593bfa9f42ce711676b9ce8c6e19c7d96a1b4356aa6affb85597ef8add7",
+      "size": 1991
+    },
+    {
+      "exists": true,
+      "logical_path": "realization/7/lifecycle/25/ExampleRain.hsr",
+      "modified_at": "2026-12-17T00:30:56.729709+00:00",
+      "original_path": "C:\\example\\wat-fra-report\\ExampleStudy\\runs\\Existing Conditions\\ExampleRain\\realization 7\\lifecycle 25\\Hydrologic Sampling\\ExampleRain.hsr",
+      "role": "realized_sampling_result",
+      "sha256": "b9c36c9706bec04df0df97cff1c8f1f0f27c7bbf472498b475d01dc4e78326fc",
+      "size": 1991
+    },
+    {
+      "exists": true,
+      "logical_path": "realization/7/lifecycle/26/ExampleRain.hsr",
+      "modified_at": "2026-12-17T00:30:56.729709+00:00",
+      "original_path": "C:\\example\\wat-fra-report\\ExampleStudy\\runs\\Existing Conditions\\ExampleRain\\realization 7\\lifecycle 26\\Hydrologic Sampling\\ExampleRain.hsr",
+      "role": "realized_sampling_result",
+      "sha256": "f0c33972d3a84bd6cbfdd9aa56d306eb68cb6e7402c779ad676ba9a488fa9380",
+      "size": 1991
+    },
+    {
+      "exists": true,
+      "logical_path": "realization/7/lifecycle/27/ExampleRain.hsr",
+      "modified_at": "2026-12-17T00:30:56.731886+00:00",
+      "original_path": "C:\\example\\wat-fra-report\\ExampleStudy\\runs\\Existing Conditions\\ExampleRain\\realization 7\\lifecycle 27\\Hydrologic Sampling\\ExampleRain.hsr",
+      "role": "realized_sampling_result",
+      "sha256": "edc73ba7c06adc51cf7aa9b441aee237ede94cd424acdcfbe67145de989d1cf7",
+      "size": 1991
+    },
+    {
+      "exists": true,
+      "logical_path": "realization/7/lifecycle/28/ExampleRain.hsr",
+      "modified_at": "2026-12-17T00:30:56.734039+00:00",
+      "original_path": "C:\\example\\wat-fra-report\\ExampleStudy\\runs\\Existing Conditions\\ExampleRain\\realization 7\\lifecycle 28\\Hydrologic Sampling\\ExampleRain.hsr",
+      "role": "realized_sampling_result",
+      "sha256": "73026bfd180b84d3809121c0d55ee85c2864913fe8a269015ff7974c34ce6b48",
+      "size": 1991
+    },
+    {
+      "exists": true,
+      "logical_path": "realization/8/lifecycle/29/ExampleRain.hsr",
+      "modified_at": "2026-12-17T00:30:56.736210+00:00",
+      "original_path": "C:\\example\\wat-fra-report\\ExampleStudy\\runs\\Existing Conditions\\ExampleRain\\realization 8\\lifecycle 29\\Hydrologic Sampling\\ExampleRain.hsr",
+      "role": "realized_sampling_result",
+      "sha256": "851eb8638e66599e04c8a816ee81c2f4337c7baebb29eb773b021ee9ce771ef4",
+      "size": 1991
+    },
+    {
+      "exists": true,
+      "logical_path": "realization/8/lifecycle/30/ExampleRain.hsr",
+      "modified_at": "2026-12-17T00:30:56.738381+00:00",
+      "original_path": "C:\\example\\wat-fra-report\\ExampleStudy\\runs\\Existing Conditions\\ExampleRain\\realization 8\\lifecycle 30\\Hydrologic Sampling\\ExampleRain.hsr",
+      "role": "realized_sampling_result",
+      "sha256": "5110cba0175ed42dcbd888eb674e19ce871e19e6da7307e15c78499b1a7ca797",
+      "size": 1991
+    },
+    {
+      "exists": true,
+      "logical_path": "realization/8/lifecycle/31/ExampleRain.hsr",
+      "modified_at": "2026-12-17T00:30:56.740561+00:00",
+      "original_path": "C:\\example\\wat-fra-report\\ExampleStudy\\runs\\Existing Conditions\\ExampleRain\\realization 8\\lifecycle 31\\Hydrologic Sampling\\ExampleRain.hsr",
+      "role": "realized_sampling_result",
+      "sha256": "8bd40c9849d5656589e7056ab1c845cbb8b1faff4928f2a88ea119c74eb8d6c6",
+      "size": 1991
+    },
+    {
+      "exists": true,
+      "logical_path": "realization/8/lifecycle/32/ExampleRain.hsr",
+      "modified_at": "2026-12-17T00:30:56.740561+00:00",
+      "original_path": "C:\\example\\wat-fra-report\\ExampleStudy\\runs\\Existing Conditions\\ExampleRain\\realization 8\\lifecycle 32\\Hydrologic Sampling\\ExampleRain.hsr",
+      "role": "realized_sampling_result",
+      "sha256": "0232ee068846a10272ef713360cd89f2795b1f7905e5d27320782a9e05131cb7",
+      "size": 1991
+    },
+    {
+      "exists": true,
+      "logical_path": "realization/9/lifecycle/33/ExampleRain.hsr",
+      "modified_at": "2026-12-17T00:30:56.742739+00:00",
+      "original_path": "C:\\example\\wat-fra-report\\ExampleStudy\\runs\\Existing Conditions\\ExampleRain\\realization 9\\lifecycle 33\\Hydrologic Sampling\\ExampleRain.hsr",
+      "role": "realized_sampling_result",
+      "sha256": "687a9391d8427c85758ba4e8a0b22ce240bae7a99db6f1ba57b96d13df8f46f1",
+      "size": 1993
+    },
+    {
+      "exists": true,
+      "logical_path": "realization/9/lifecycle/34/ExampleRain.hsr",
+      "modified_at": "2026-12-17T00:30:56.744916+00:00",
+      "original_path": "C:\\example\\wat-fra-report\\ExampleStudy\\runs\\Existing Conditions\\ExampleRain\\realization 9\\lifecycle 34\\Hydrologic Sampling\\ExampleRain.hsr",
+      "role": "realized_sampling_result",
+      "sha256": "bbf05390454eb5aea68513dea10b014c163124dd142e3754e9ba7ce34d46049e",
+      "size": 1993
+    },
+    {
+      "exists": true,
+      "logical_path": "realization/9/lifecycle/35/ExampleRain.hsr",
+      "modified_at": "2026-12-17T00:30:56.747086+00:00",
+      "original_path": "C:\\example\\wat-fra-report\\ExampleStudy\\runs\\Existing Conditions\\ExampleRain\\realization 9\\lifecycle 35\\Hydrologic Sampling\\ExampleRain.hsr",
+      "role": "realized_sampling_result",
+      "sha256": "671fa903ffea314491e7f477a70ab468378f911978d6f0d0bd0ad6583a168654",
+      "size": 1993
+    },
+    {
+      "exists": true,
+      "logical_path": "realization/9/lifecycle/36/ExampleRain.hsr",
+      "modified_at": "2026-12-17T00:30:56.747086+00:00",
+      "original_path": "C:\\example\\wat-fra-report\\ExampleStudy\\runs\\Existing Conditions\\ExampleRain\\realization 9\\lifecycle 36\\Hydrologic Sampling\\ExampleRain.hsr",
+      "role": "realized_sampling_result",
+      "sha256": "6ccde57f3569f9f47764dea254536a64bd0043c59caf7d0adce226664dd8f7b3",
+      "size": 1993
+    },
+    {
+      "exists": true,
+      "logical_path": "realization/10/lifecycle/37/ExampleRain.hsr",
+      "modified_at": "2026-12-17T00:30:56.749274+00:00",
+      "original_path": "C:\\example\\wat-fra-report\\ExampleStudy\\runs\\Existing Conditions\\ExampleRain\\realization 10\\lifecycle 37\\Hydrologic Sampling\\ExampleRain.hsr",
+      "role": "realized_sampling_result",
+      "sha256": "cdb31713ff411992569e6e2eeb1a661f8fafd645deac02b79ddc5de13ebcb2be",
+      "size": 1993
+    },
+    {
+      "exists": true,
+      "logical_path": "realization/10/lifecycle/38/ExampleRain.hsr",
+      "modified_at": "2026-12-17T00:30:56.751436+00:00",
+      "original_path": "C:\\example\\wat-fra-report\\ExampleStudy\\runs\\Existing Conditions\\ExampleRain\\realization 10\\lifecycle 38\\Hydrologic Sampling\\ExampleRain.hsr",
+      "role": "realized_sampling_result",
+      "sha256": "58d0bae88cdb90cb5a39984acde082ea401757c2c092219833b45e17ee5c1191",
+      "size": 1993
+    },
+    {
+      "exists": true,
+      "logical_path": "realization/10/lifecycle/39/ExampleRain.hsr",
+      "modified_at": "2026-12-17T00:30:56.753603+00:00",
+      "original_path": "C:\\example\\wat-fra-report\\ExampleStudy\\runs\\Existing Conditions\\ExampleRain\\realization 10\\lifecycle 39\\Hydrologic Sampling\\ExampleRain.hsr",
+      "role": "realized_sampling_result",
+      "sha256": "d2e9fb7e1fd3b45f5da054d22b1c8b3f86c3af8c351475d83f517999ee0fd472",
+      "size": 1993
+    },
+    {
+      "exists": true,
+      "logical_path": "realization/10/lifecycle/40/ExampleRain.hsr",
+      "modified_at": "2026-12-17T00:30:56.755807+00:00",
+      "original_path": "C:\\example\\wat-fra-report\\ExampleStudy\\runs\\Existing Conditions\\ExampleRain\\realization 10\\lifecycle 40\\Hydrologic Sampling\\ExampleRain.hsr",
+      "role": "realized_sampling_result",
+      "sha256": "9b600aca3192c0d32695c322be624a814b4fd74a3bd6b2979ea56499fac2eaaa",
+      "size": 1993
+    }
+  ],
+  "state": {
+    "algorithm": "sha256",
+    "fingerprint": "bdc8c0c4a1203fad93028d9440e52352171d44880697e3c8e828828c98a1c7f6",
+    "scope": "configuration-and-results-v1"
+  },
+  "study": {
+    "name": "ExampleStudy",
+    "original_path": "C:\\example\\wat-fra-report\\ExampleStudy"
+  },
+  "tool": {
+    "name": "wat-fra-report",
+    "version": "0.1.0"
+  }
+}

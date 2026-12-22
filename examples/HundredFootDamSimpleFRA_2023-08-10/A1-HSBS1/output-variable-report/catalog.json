@@ -1,0 +1,98 @@
+{
+  "archive_schema_version": 3,
+  "report": {
+    "id": "output-variable-report",
+    "renderer_revision": 16,
+    "schema_version": 1,
+    "title": "Output Variable Report"
+  },
+  "snapshots": [
+    {
+      "bundle_fingerprint": "f396984be8dfa0b9a914ff3a1f4d50a35f08378ff70d28411ec216fd8264c029",
+      "captured_at": "2026-12-21T23:41:12.064814+00:00",
+      "coverage": {
+        "configured_lifecycles": 10,
+        "configured_realizations": 5,
+        "event_count": 0,
+        "frequency_declared_outputs": 7,
+        "frequency_expected_records": 56,
+        "frequency_incomplete_records": 4,
+        "frequency_invalid_declarations": 0,
+        "frequency_invalid_records": 0,
+        "frequency_missing_records": 0,
+        "frequency_point_rows": 8400,
+        "frequency_present_records": 56,
+        "output_variable_cell_rows": 4000,
+        "output_variable_declared_outputs": 8,
+        "output_variable_expected_records": 40,
+        "output_variable_incomplete_records": 0,
+        "output_variable_invalid_declarations": 0,
+        "output_variable_invalid_records": 0,
+        "output_variable_missing_cells": 0,
+        "output_variable_missing_records": 0,
+        "output_variable_present_records": 40,
+        "present_lifecycles": 10,
+        "present_realizations": 5
+      },
+      "model_state_fingerprint": "c8167df92bba29af700b817995874c6248e8a8f98b3e0c59d3e8bafb7173402d",
+      "quality": {
+        "errors": 0,
+        "findings": [
+          {
+            "code": "frequency-value-missing",
+            "family": "frequency",
+            "message": "Frequency record contains 1 HEC-DSS no-data value: /A1-HSBS1/ResSim-A1/Probability-Elev/Frequency 05/Hundred Foot Dam-Pool Elev 1DAY/A1:HSBS1:ResSim-A1/",
+            "output_name": "Hundred Foot Dam-Pool Elev 1DAY",
+            "owner_name": "A1",
+            "owner_program": "ResSim",
+            "realization_number": null,
+            "severity": "warning",
+            "source_pathname": "/A1-HSBS1/ResSim-A1/Probability-Elev/Frequency 05/Hundred Foot Dam-Pool Elev 1DAY/A1:HSBS1:ResSim-A1/"
+          },
+          {
+            "code": "frequency-value-missing",
+            "family": "frequency",
+            "message": "Frequency record contains 1 HEC-DSS no-data value: /A1-HSBS1/ResSim-A1/Probability-Elev/Frequency 95/Hundred Foot Dam-Pool Elev 1DAY/A1:HSBS1:ResSim-A1/",
+            "output_name": "Hundred Foot Dam-Pool Elev 1DAY",
+            "owner_name": "A1",
+            "owner_program": "ResSim",
+            "realization_number": null,
+            "severity": "warning",
+            "source_pathname": "/A1-HSBS1/ResSim-A1/Probability-Elev/Frequency 95/Hundred Foot Dam-Pool Elev 1DAY/A1:HSBS1:ResSim-A1/"
+          },
+          {
+            "code": "frequency-value-missing",
+            "family": "frequency",
+            "message": "Frequency record contains 1 HEC-DSS no-data value: /A1-HSBS1/ResSim-A1/Probability-Stor/Frequency 05/Hundred Foot Dam-Pool Stor 1DAY/A1:HSBS1:ResSim-A1/",
+            "output_name": "Hundred Foot Dam-Pool Stor 1DAY",
+            "owner_name": "A1",
+            "owner_program": "ResSim",
+            "realization_number": null,
+            "severity": "warning",
+            "source_pathname": "/A1-HSBS1/ResSim-A1/Probability-Stor/Frequency 05/Hundred Foot Dam-Pool Stor 1DAY/A1:HSBS1:ResSim-A1/"
+          },
+          {
+            "code": "frequency-value-missing",
+            "family": "frequency",
+            "message": "Frequency record contains 1 HEC-DSS no-data value: /A1-HSBS1/ResSim-A1/Probability-Stor/Frequency 95/Hundred Foot Dam-Pool Stor 1DAY/A1:HSBS1:ResSim-A1/",
+            "output_name": "Hundred Foot Dam-Pool Stor 1DAY",
+            "owner_name": "A1",
+            "owner_program": "ResSim",
+            "realization_number": null,
+            "severity": "warning",
+            "source_pathname": "/A1-HSBS1/ResSim-A1/Probability-Stor/Frequency 95/Hundred Foot Dam-Pool Stor 1DAY/A1:HSBS1:ResSim-A1/"
+          }
+        ],
+        "information": 0,
+        "is_valid": true,
+        "warnings": 4
+      },
+      "report": "run-f396984be8dfa0b9a914ff3a1f4d50a35f08378ff70d28411ec216fd8264c029/report.html",
+      "report_id": "output-variable-report",
+      "report_title": "Output Variable Report",
+      "simulation": "A1-HSBS1",
+      "state_fingerprint": "66a308d56c83b40c569010573b08257b816069128b6e7ffa6b07482d99aa2d7a",
+      "study": "HundredFootDamSimpleFRA_2023-08-10"
+    }
+  ]
+}

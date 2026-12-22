@@ -1,0 +1,41 @@
+{
+  "simulation": "SyntheticRain",
+  "coverage": {
+    "configured_realizations": 2,
+    "present_realizations": 2,
+    "configured_lifecycles": 4,
+    "present_lifecycles": 2,
+    "complete_lifecycles": 2,
+    "hsr_files": 2,
+    "event_count": 6
+  },
+  "sampler": {
+    "family": "LogPearsonTypeIII",
+    "duration": "Days7",
+    "mean_log": 2.5,
+    "standard_deviation_log": 0.4,
+    "skew": 0.1,
+    "particular_probabilities": [0.001, 0.01],
+    "stratification": {
+      "apply": true,
+      "distribution": "EXPONENTIAL",
+      "location": "SYN-SYN N Inflow-Test",
+      "first_bound": 0.001
+    }
+  },
+  "realized": {
+    "identities": [[1, 1], [2, 2]],
+    "event_probabilities": [0.0001, 0.005, 0.25, 0.001, 0.01, 0.5],
+    "mean_logs": [2.45, 2.55]
+  },
+  "quality": {
+    "errors": 0,
+    "warnings": 1,
+    "information": 1,
+    "codes": [
+      "lifecycle-coverage-mismatch",
+      "all-present-lifecycles-complete"
+    ]
+  },
+  "fingerprint": "bb6a6761da6985779217e8ea3c9263a2962cc1d51126c871099416f2f336c120"
+}

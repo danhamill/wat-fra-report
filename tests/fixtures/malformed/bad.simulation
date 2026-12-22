@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WatSimulation SimulationName="Broken" Description="Malformed simulation fixture" FPart="Existing_Conditions:Broken" HasComputed="true" ComputeError="false" Parent="Broken" LastComputedBy="Test User" LastComputedDate="1797370851004" IsFrmSimulation="true" StopOnError="true" StopEventOnError="true" OutputVarsOptional="false" SaveRealizationResults="true" SaveEventFolders="false" SaveLifecycleDssFiles="true" NumRealizations="2" NumLifeCycles="4" YearsInRealization="100" LifecycleSeed="0" EventSeed="0" RealizationSeed="0" CalcConvergence="false" MinConvergenceRealization="2">
+  <ModelAlternatives ModelAlternativeCount="1">
+    <ModelAlternative0 Program="Scripting" Name="BrokenPostProcess" File="scripting/BrokenPostProcess.scAlt">
+      <Description />
+    </ModelAlternative0>
+  </ModelAlternatives>
+  <HydrologicEventAlt>
+    <NotAModelAlternative Program="Hydrologic Sampling" Name="BrokenSampler" File="hs/Bad.hs" />
+  </HydrologicEventAlt>
+  <TimeWindowManager Class="hec2.plugin.timewindow.TimeWindowManagerImpl" />
+  <RestartWatOnError>
+    false
+    <NumErrorsToRestart>3</NumErrorsToRestart>
+    <MaxTimesToRestart>3</MaxTimesToRestart>
+  </RestartWatOnError>
+  <UseStratifiedSampling>true</UseStratifiedSampling>
+  <OutputTracker PlottingPosition="HAZEN">
+    <UseDefaultFreqMethod>false</UseDefaultFreqMethod>
+  </OutputTracker>
+  <KeepOutputFilters Enabled="true">
+    <Filter>*.hsr</Filter>
+    <Filter>*.hsx</Filter>
+  </KeepOutputFilters>
+  <EditUserSeedsAllowed>false</EditUserSeedsAllowed>
+</WatSimulation>

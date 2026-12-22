@@ -1,0 +1,6 @@
+tests/fixtures/** text eol=lf
+tests/fixtures/dss/*.dss binary
+tests/fixtures/hundredFootDam/*.hsr -text
+tests/fixtures/hundredFootDam/*.hsx -text
+tests/fixtures/shafer/*.hsr -text
+tests/fixtures/shafer/*.hsx -text

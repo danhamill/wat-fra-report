@@ -1,0 +1,52 @@
+{
+  "archive_schema_version": 3,
+  "report": {
+    "id": "hydrologic-sampler-statistics",
+    "renderer_revision": 1,
+    "schema_version": 1,
+    "title": "Hydrologic Sampler Statistics Report"
+  },
+  "snapshots": [
+    {
+      "bundle_fingerprint": "721084e3027f12fc2f174b774e5cc2ab9b5caecf9ae0a3e823a7cc45640846af",
+      "captured_at": "2026-12-17T00:31:07.845717+00:00",
+      "coverage": {
+        "complete_lifecycles": 40,
+        "configured_lifecycles": 40,
+        "configured_realizations": 10,
+        "event_count": 120,
+        "hsr_files": 40,
+        "present_lifecycles": 40,
+        "present_realizations": 10
+      },
+      "model_state_fingerprint": "4dfc8eab67490d91b86e24bc1fed91d9a3bd17cf2be0200bf5b12d5453085aa9",
+      "quality": {
+        "errors": 0,
+        "findings": [
+          {
+            "code": "all-present-lifecycles-complete",
+            "lifecycle": null,
+            "message": "All 40 present lifecycles are complete",
+            "realization": null,
+            "severity": "information",
+            "source": {
+              "attribute": null,
+              "element": null,
+              "line": null,
+              "path": "C:\\example\\wat-fra-report\\ExampleStudy\\runs\\Existing Conditions\\ExampleRain"
+            }
+          }
+        ],
+        "information": 1,
+        "is_valid": true,
+        "warnings": 0
+      },
+      "report": "run-example/report.html",
+      "report_id": "hydrologic-sampler-statistics",
+      "report_title": "Hydrologic Sampler Statistics Report",
+      "simulation": "ExampleRain",
+      "state_fingerprint": "bdc8c0c4a1203fad93028d9440e52352171d44880697e3c8e828828c98a1c7f6",
+      "study": "ExampleStudy"
+    }
+  ]
+}

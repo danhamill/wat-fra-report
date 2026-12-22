@@ -1,0 +1,538 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<HSLifecycle HSAlternative="RainHS" Type="Hydrograph" Method="Artificial">
+  <HeadwaterFlows>
+    <Location Name="SCC-SCC N Inflow-Tule" />
+  </HeadwaterFlows>
+  <watersheds>
+    <watershed Name="Watershed 1" />
+  </watersheds>
+  <Seasons>
+    <Season />
+  </Seasons>
+  <FlowSeasonShapeSets>
+    <FlowSeasonShapeSet>
+      <Name />
+      <ShapeSets>
+        <ShapeSet Name="1997" />
+        <ShapeSet Name="2016" />
+        <ShapeSet Name="2017" />
+        <ShapeSet Name="2023" />
+      </ShapeSets>
+    </FlowSeasonShapeSet>
+  </FlowSeasonShapeSets>
+  <PrecipSeasonShapeSets />
+  <SeasonRealizationSpecificPrimaryFlowDistributions>
+    <SeasonRealizationSpecificPrimaryFlowDistribution>
+      <Name />
+      <RealizationSpecificPrimaryFlowDistributions>
+        <PrimaryFlow Duration="Days7" DistributionData="SCC-SCC N Inflow-Tule: LogPearson3: Days7(MeanLog=2.89,StDvLog=0.47,Skew=-0.16) " />
+      </RealizationSpecificPrimaryFlowDistributions>
+    </SeasonRealizationSpecificPrimaryFlowDistribution>
+  </SeasonRealizationSpecificPrimaryFlowDistributions>
+  <SeasonRealizationSpecificPrecipDistributions>
+    <SeasonRealizationSpecificPrecipDistribution>
+      <Name />
+      <RealizationSpecificPrecipDistribution>
+        <Precip DistributionData="BASIN AVERAGE:Watershed 1: Pearson3: Days1(Mean=NaN,StDv=NaN,Skew=NaN) " />
+      </RealizationSpecificPrecipDistribution>
+    </SeasonRealizationSpecificPrecipDistribution>
+  </SeasonRealizationSpecificPrecipDistributions>
+  <WaterYears>
+    <WaterYear WaterYearNum="1" DateStart="1 December 3000, 00:00" DateEnd="3 December 3000, 00:00" StratificationWeight="0.18886916921031283">
+      <Events>
+        <Event EventDate="01Dec3000" EventDateStart="28Nov3000, 05:00" EventDateEnd="09Dec3000, 05:00" EventDayOfYear="335" ShapeSetName="2016">
+          <Location Name="SCC-SCC N Inflow-Tule" LocType="HdWtr" DssFile="/tmp/tmp.6059mOvuaI/study/runs/WCM/RainAP/realization 1/lifecycle 1/Rain.dss" DssPath="//SCC-SCC N Inflow-Tule/FLOW//1Hour/C:000001|WCM:RainAP:HydroSampl-RainHS/" DurationGranul="Peak" DurationValue="0.0">
+            <Magnitude Days7="181.12456296906464" />
+            <DurationOutputList>
+              <Entry Granul="Peak" Value="0.0" Magnitude="773.4717303410207" />
+              <Entry Granul="Days" Value="3.0" Magnitude="285.06428158169336" />
+              <Entry Granul="Days" Value="1.0" Magnitude="457.8534794190946" />
+              <Entry Granul="Days" Value="7.0" Magnitude="181.12456296906475" />
+            </DurationOutputList>
+          </Location>
+        </Event>
+      </Events>
+    </WaterYear>
+    <WaterYear WaterYearNum="2" DateStart="1 December 3001, 00:00" DateEnd="3 December 3001, 00:00" StratificationWeight="0.15319760613211908">
+      <Events>
+        <Event EventDate="01Dec3001" EventDateStart="28Nov3001, 05:00" EventDateEnd="09Dec3001, 05:00" EventDayOfYear="335" ShapeSetName="2016">
+          <Location Name="SCC-SCC N Inflow-Tule" LocType="HdWtr" DssFile="/tmp/tmp.6059mOvuaI/study/runs/WCM/RainAP/realization 1/lifecycle 1/Rain.dss" DssPath="//SCC-SCC N Inflow-Tule/FLOW//1Hour/C:000002|WCM:RainAP:HydroSampl-RainHS/" DurationGranul="Peak" DurationValue="0.0">
+            <Magnitude Days7="401.7495085899025" />
+            <DurationOutputList>
+              <Entry Granul="Peak" Value="0.0" Magnitude="1715.6253270063662" />
+              <Entry Granul="Days" Value="3.0" Magnitude="632.2965431339054" />
+              <Entry Granul="Days" Value="1.0" Magnitude="1015.5575110716208" />
+              <Entry Granul="Days" Value="7.0" Magnitude="401.74950858990223" />
+            </DurationOutputList>
+          </Location>
+        </Event>
+      </Events>
+    </WaterYear>
+    <WaterYear WaterYearNum="3" DateStart="1 December 3002, 00:00" DateEnd="3 December 3002, 00:00" StratificationWeight="0.1242633015369371">
+      <Events>
+        <Event EventDate="01Dec3002" EventDateStart="28Nov3002, 05:00" EventDateEnd="09Dec3002, 05:00" EventDayOfYear="335" ShapeSetName="2016">
+          <Location Name="SCC-SCC N Inflow-Tule" LocType="HdWtr" DssFile="/tmp/tmp.6059mOvuaI/study/runs/WCM/RainAP/realization 1/lifecycle 1/Rain.dss" DssPath="//SCC-SCC N Inflow-Tule/FLOW//1Hour/C:000003|WCM:RainAP:HydroSampl-RainHS/" DurationGranul="Peak" DurationValue="0.0">
+            <Magnitude Days7="577.8583915561967" />
+            <DurationOutputList>
+              <Entry Granul="Peak" Value="0.0" Magnitude="2467.678169555551" />
+              <Entry Granul="Days" Value="3.0" Magnitude="909.466858302674" />
+              <Entry Granul="Days" Value="1.0" Magnitude="1460.7321660216478" />
+              <Entry Granul="Days" Value="7.0" Magnitude="577.8583915561974" />
+            </DurationOutputList>
+          </Location>
+        </Event>
+      </Events>
+    </WaterYear>
+    <WaterYear WaterYearNum="4" DateStart="1 December 3003, 00:00" DateEnd="3 December 3003, 00:00" StratificationWeight="0.1007937950123251">
+      <Events>
+        <Event EventDate="01Dec3003" EventDateStart="28Nov3003, 05:00" EventDateEnd="09Dec3003, 05:00" EventDayOfYear="335" ShapeSetName="2016">
+          <Location Name="SCC-SCC N Inflow-Tule" LocType="HdWtr" DssFile="/tmp/tmp.6059mOvuaI/study/runs/WCM/RainAP/realization 1/lifecycle 1/Rain.dss" DssPath="//SCC-SCC N Inflow-Tule/FLOW//1Hour/C:000004|WCM:RainAP:HydroSampl-RainHS/" DurationGranul="Peak" DurationValue="0.0">
+            <Magnitude Days7="800.0587915716732" />
+            <DurationOutputList>
+              <Entry Granul="Peak" Value="0.0" Magnitude="3416.559564023244" />
+              <Entry Granul="Days" Value="3.0" Magnitude="1259.1786608282955" />
+              <Entry Granul="Days" Value="1.0" Magnitude="2022.4186905201311" />
+              <Entry Granul="Days" Value="7.0" Magnitude="800.0587915716739" />
+            </DurationOutputList>
+          </Location>
+        </Event>
+      </Events>
+    </WaterYear>
+    <WaterYear WaterYearNum="5" DateStart="1 December 3004, 00:00" DateEnd="3 December 3004, 00:00" StratificationWeight="0.08175695468679267">
+      <Events>
+        <Event EventDate="01Dec3004" EventDateStart="29Nov3004, 00:00" EventDateEnd="10Dec3004, 00:00" EventDayOfYear="336" ShapeSetName="1997">
+          <Location Name="SCC-SCC N Inflow-Tule" LocType="HdWtr" DssFile="/tmp/tmp.6059mOvuaI/study/runs/WCM/RainAP/realization 1/lifecycle 1/Rain.dss" DssPath="//SCC-SCC N Inflow-Tule/FLOW//1Hour/C:000005|WCM:RainAP:HydroSampl-RainHS/" DurationGranul="Peak" DurationValue="0.0">
+            <Magnitude Days7="1170.831911128516" />
+            <DurationOutputList>
+              <Entry Granul="Peak" Value="0.0" Magnitude="8140.800697496632" />
+              <Entry Granul="Days" Value="3.0" Magnitude="2010.8865373343058" />
+              <Entry Granul="Days" Value="1.0" Magnitude="3887.3782789315096" />
+              <Entry Granul="Days" Value="7.0" Magnitude="1170.8319111285155" />
+            </DurationOutputList>
+          </Location>
+        </Event>
+      </Events>
+    </WaterYear>
+    <WaterYear WaterYearNum="6" DateStart="1 December 3005, 00:00" DateEnd="3 December 3005, 00:00" StratificationWeight="0.0663155865779329">
+      <Events>
+        <Event EventDate="01Dec3005" EventDateStart="27Nov3005, 03:00" EventDateEnd="09Dec3005, 03:00" EventDayOfYear="335" ShapeSetName="2017">
+          <Location Name="SCC-SCC N Inflow-Tule" LocType="HdWtr" DssFile="/tmp/tmp.6059mOvuaI/study/runs/WCM/RainAP/realization 1/lifecycle 1/Rain.dss" DssPath="//SCC-SCC N Inflow-Tule/FLOW//1Hour/C:000006|WCM:RainAP:HydroSampl-RainHS/" DurationGranul="Peak" DurationValue="0.0">
+            <Magnitude Days7="1286.15939269933" />
+            <DurationOutputList>
+              <Entry Granul="Peak" Value="0.0" Magnitude="4066.3659328076674" />
+              <Entry Granul="Days" Value="3.0" Magnitude="1792.560410897057" />
+              <Entry Granul="Days" Value="1.0" Magnitude="2660.069899672593" />
+              <Entry Granul="Days" Value="7.0" Magnitude="1286.1593926993298" />
+            </DurationOutputList>
+          </Location>
+        </Event>
+      </Events>
+    </WaterYear>
+    <WaterYear WaterYearNum="7" DateStart="1 December 3006, 00:00" DateEnd="3 December 3006, 00:00" StratificationWeight="0.053790616835264204">
+      <Events>
+        <Event EventDate="01Dec3006" EventDateStart="27Nov3006, 03:00" EventDateEnd="09Dec3006, 03:00" EventDayOfYear="335" ShapeSetName="2017">
+          <Location Name="SCC-SCC N Inflow-Tule" LocType="HdWtr" DssFile="/tmp/tmp.6059mOvuaI/study/runs/WCM/RainAP/realization 1/lifecycle 1/Rain.dss" DssPath="//SCC-SCC N Inflow-Tule/FLOW//1Hour/C:000007|WCM:RainAP:HydroSampl-RainHS/" DurationGranul="Peak" DurationValue="0.0">
+            <Magnitude Days7="1500.5329838869093" />
+            <DurationOutputList>
+              <Entry Granul="Peak" Value="0.0" Magnitude="4744.136878653876" />
+              <Entry Granul="Days" Value="3.0" Magnitude="2091.339562910386" />
+              <Entry Granul="Days" Value="1.0" Magnitude="3103.4432019551255" />
+              <Entry Granul="Days" Value="7.0" Magnitude="1500.5329838869086" />
+            </DurationOutputList>
+          </Location>
+        </Event>
+      </Events>
+    </WaterYear>
+    <WaterYear WaterYearNum="8" DateStart="1 December 3007, 00:00" DateEnd="3 December 3007, 00:00" StratificationWeight="0.043631227722277566">
+      <Events>
+        <Event EventDate="01Dec3007" EventDateStart="27Nov3007, 03:00" EventDateEnd="09Dec3007, 03:00" EventDayOfYear="335" ShapeSetName="2017">
+          <Location Name="SCC-SCC N Inflow-Tule" LocType="HdWtr" DssFile="/tmp/tmp.6059mOvuaI/study/runs/WCM/RainAP/realization 1/lifecycle 1/Rain.dss" DssPath="//SCC-SCC N Inflow-Tule/FLOW//1Hour/C:000008|WCM:RainAP:HydroSampl-RainHS/" DurationGranul="Peak" DurationValue="0.0">
+            <Magnitude Days7="1873.0882508955872" />
+            <DurationOutputList>
+              <Entry Granul="Peak" Value="0.0" Magnitude="5922.020471038687" />
+              <Entry Granul="Days" Value="3.0" Magnitude="2610.581444050276" />
+              <Entry Granul="Days" Value="1.0" Magnitude="3873.9721561109236" />
+              <Entry Granul="Days" Value="7.0" Magnitude="1873.0882508955851" />
+            </DurationOutputList>
+          </Location>
+        </Event>
+      </Events>
+    </WaterYear>
+    <WaterYear WaterYearNum="9" DateStart="1 December 3008, 00:00" DateEnd="3 December 3008, 00:00" StratificationWeight="0.035390633990745046">
+      <Events>
+        <Event EventDate="01Dec3008" EventDateStart="29Nov3008, 00:00" EventDateEnd="10Dec3008, 00:00" EventDayOfYear="336" ShapeSetName="1997">
+          <Location Name="SCC-SCC N Inflow-Tule" LocType="HdWtr" DssFile="/tmp/tmp.6059mOvuaI/study/runs/WCM/RainAP/realization 1/lifecycle 1/Rain.dss" DssPath="//SCC-SCC N Inflow-Tule/FLOW//1Hour/C:000009|WCM:RainAP:HydroSampl-RainHS/" DurationGranul="Peak" DurationValue="0.0">
+            <Magnitude Days7="2329.917317791426" />
+            <DurationOutputList>
+              <Entry Granul="Peak" Value="0.0" Magnitude="16199.927885040344" />
+              <Entry Granul="Days" Value="3.0" Magnitude="4001.5986265124648" />
+              <Entry Granul="Days" Value="1.0" Magnitude="7735.7559926418735" />
+              <Entry Granul="Days" Value="7.0" Magnitude="2329.917317791426" />
+            </DurationOutputList>
+          </Location>
+        </Event>
+      </Events>
+    </WaterYear>
+    <WaterYear WaterYearNum="10" DateStart="1 December 3009, 00:00" DateEnd="3 December 3009, 00:00" StratificationWeight="0.028706434351086774">
+      <Events>
+        <Event EventDate="01Dec3009" EventDateStart="27Nov3009, 03:00" EventDateEnd="09Dec3009, 03:00" EventDayOfYear="335" ShapeSetName="2017">
+          <Location Name="SCC-SCC N Inflow-Tule" LocType="HdWtr" DssFile="/tmp/tmp.6059mOvuaI/study/runs/WCM/RainAP/realization 1/lifecycle 1/Rain.dss" DssPath="//SCC-SCC N Inflow-Tule/FLOW//1Hour/C:000010|WCM:RainAP:HydroSampl-RainHS/" DurationGranul="Peak" DurationValue="0.0">
+            <Magnitude Days7="2350.2158015669324" />
+            <DurationOutputList>
+              <Entry Granul="Peak" Value="0.0" Magnitude="7430.523405175002" />
+              <Entry Granul="Days" Value="3.0" Magnitude="3275.5689744734796" />
+              <Entry Granul="Days" Value="1.0" Magnitude="4860.780356595028" />
+              <Entry Granul="Days" Value="7.0" Magnitude="2350.2158015669334" />
+            </DurationOutputList>
+          </Location>
+        </Event>
+      </Events>
+    </WaterYear>
+    <WaterYear WaterYearNum="11" DateStart="1 December 3010, 00:00" DateEnd="3 December 3010, 00:00" StratificationWeight="0.023284673944206635">
+      <Events>
+        <Event EventDate="01Dec3010" EventDateStart="27Nov3010, 03:00" EventDateEnd="09Dec3010, 03:00" EventDayOfYear="335" ShapeSetName="2017">
+          <Location Name="SCC-SCC N Inflow-Tule" LocType="HdWtr" DssFile="/tmp/tmp.6059mOvuaI/study/runs/WCM/RainAP/realization 1/lifecycle 1/Rain.dss" DssPath="//SCC-SCC N Inflow-Tule/FLOW//1Hour/C:000011|WCM:RainAP:HydroSampl-RainHS/" DurationGranul="Peak" DurationValue="0.0">
+            <Magnitude Days7="2743.188236951763" />
+            <DurationOutputList>
+              <Entry Granul="Peak" Value="0.0" Magnitude="8672.958621876718" />
+              <Entry Granul="Days" Value="3.0" Magnitude="3823.266899196659" />
+              <Entry Granul="Days" Value="1.0" Magnitude="5673.536654688319" />
+              <Entry Granul="Days" Value="7.0" Magnitude="2743.1882369517616" />
+            </DurationOutputList>
+          </Location>
+        </Event>
+      </Events>
+    </WaterYear>
+    <WaterYear WaterYearNum="12" DateStart="1 December 3011, 00:00" DateEnd="3 December 3011, 00:00" StratificationWeight="0.018886916921031283">
+      <Events>
+        <Event EventDate="01Dec3011" EventDateStart="27Nov3011, 03:00" EventDateEnd="09Dec3011, 03:00" EventDayOfYear="335" ShapeSetName="2017">
+          <Location Name="SCC-SCC N Inflow-Tule" LocType="HdWtr" DssFile="/tmp/tmp.6059mOvuaI/study/runs/WCM/RainAP/realization 1/lifecycle 1/Rain.dss" DssPath="//SCC-SCC N Inflow-Tule/FLOW//1Hour/C:000012|WCM:RainAP:HydroSampl-RainHS/" DurationGranul="Peak" DurationValue="0.0">
+            <Magnitude Days7="3058.6902759566874" />
+            <DurationOutputList>
+              <Entry Granul="Peak" Value="0.0" Magnitude="9670.460759188323" />
+              <Entry Granul="Days" Value="3.0" Magnitude="4262.99191919637" />
+              <Entry Granul="Days" Value="1.0" Magnitude="6326.066568170452" />
+              <Entry Granul="Days" Value="7.0" Magnitude="3058.690275956687" />
+            </DurationOutputList>
+          </Location>
+        </Event>
+      </Events>
+    </WaterYear>
+    <WaterYear WaterYearNum="13" DateStart="1 December 3012, 00:00" DateEnd="3 December 3012, 00:00" StratificationWeight="0.015319760613211941">
+      <Events>
+        <Event EventDate="01Dec3012" EventDateStart="27Nov3012, 03:00" EventDateEnd="09Dec3012, 03:00" EventDayOfYear="336" ShapeSetName="2017">
+          <Location Name="SCC-SCC N Inflow-Tule" LocType="HdWtr" DssFile="/tmp/tmp.6059mOvuaI/study/runs/WCM/RainAP/realization 1/lifecycle 1/Rain.dss" DssPath="//SCC-SCC N Inflow-Tule/FLOW//1Hour/C:000013|WCM:RainAP:HydroSampl-RainHS/" DurationGranul="Peak" DurationValue="0.0">
+            <Magnitude Days7="3785.4478563835382" />
+            <DurationOutputList>
+              <Entry Granul="Peak" Value="0.0" Magnitude="11968.202612361834" />
+              <Entry Granul="Days" Value="3.0" Magnitude="5275.896598342191" />
+              <Entry Granul="Days" Value="1.0" Magnitude="7829.166397807425" />
+              <Entry Granul="Days" Value="7.0" Magnitude="3785.447856383536" />
+            </DurationOutputList>
+          </Location>
+        </Event>
+      </Events>
+    </WaterYear>
+    <WaterYear WaterYearNum="14" DateStart="1 December 3013, 00:00" DateEnd="3 December 3013, 00:00" StratificationWeight="0.012426330153693765">
+      <Events>
+        <Event EventDate="01Dec3013" EventDateStart="29Nov3013, 00:00" EventDateEnd="10Dec3013, 00:00" EventDayOfYear="335" ShapeSetName="1997">
+          <Location Name="SCC-SCC N Inflow-Tule" LocType="HdWtr" DssFile="/tmp/tmp.6059mOvuaI/study/runs/WCM/RainAP/realization 1/lifecycle 1/Rain.dss" DssPath="//SCC-SCC N Inflow-Tule/FLOW//1Hour/C:000014|WCM:RainAP:HydroSampl-RainHS/" DurationGranul="Peak" DurationValue="0.0">
+            <Magnitude Days7="3931.0290062714757" />
+            <DurationOutputList>
+              <Entry Granul="Peak" Value="0.0" Magnitude="27332.466233593856" />
+              <Entry Granul="Days" Value="3.0" Magnitude="6751.4843347264095" />
+              <Entry Granul="Days" Value="1.0" Magnitude="13051.742634944372" />
+              <Entry Granul="Days" Value="7.0" Magnitude="3931.0290062714776" />
+            </DurationOutputList>
+          </Location>
+        </Event>
+      </Events>
+    </WaterYear>
+    <WaterYear WaterYearNum="15" DateStart="1 December 3014, 00:00" DateEnd="3 December 3014, 00:00" StratificationWeight="0.0100793795012325">
+      <Events>
+        <Event EventDate="01Dec3014" EventDateStart="27Nov3014, 03:00" EventDateEnd="09Dec3014, 03:00" EventDayOfYear="335" ShapeSetName="2017">
+          <Location Name="SCC-SCC N Inflow-Tule" LocType="HdWtr" DssFile="/tmp/tmp.6059mOvuaI/study/runs/WCM/RainAP/realization 1/lifecycle 1/Rain.dss" DssPath="//SCC-SCC N Inflow-Tule/FLOW//1Hour/C:000015|WCM:RainAP:HydroSampl-RainHS/" DurationGranul="Peak" DurationValue="0.0">
+            <Magnitude Days7="4256.435524029349" />
+            <DurationOutputList>
+              <Entry Granul="Peak" Value="0.0" Magnitude="13457.293480382414" />
+              <Entry Granul="Days" Value="3.0" Magnitude="5932.326782528541" />
+              <Entry Granul="Days" Value="1.0" Magnitude="8803.275924926125" />
+              <Entry Granul="Days" Value="7.0" Magnitude="4256.435524029346" />
+            </DurationOutputList>
+          </Location>
+        </Event>
+      </Events>
+    </WaterYear>
+    <WaterYear WaterYearNum="16" DateStart="1 December 3015, 00:00" DateEnd="3 December 3015, 00:00" StratificationWeight="0.008175695468679245">
+      <Events>
+        <Event EventDate="01Dec3015" EventDateStart="29Nov3015, 00:00" EventDateEnd="10Dec3015, 00:00" EventDayOfYear="335" ShapeSetName="1997">
+          <Location Name="SCC-SCC N Inflow-Tule" LocType="HdWtr" DssFile="/tmp/tmp.6059mOvuaI/study/runs/WCM/RainAP/realization 1/lifecycle 1/Rain.dss" DssPath="//SCC-SCC N Inflow-Tule/FLOW//1Hour/C:000016|WCM:RainAP:HydroSampl-RainHS/" DurationGranul="Peak" DurationValue="0.0">
+            <Magnitude Days7="5037.7623173550755" />
+            <DurationOutputList>
+              <Entry Granul="Peak" Value="0.0" Magnitude="35027.58901353931" />
+              <Entry Granul="Days" Value="3.0" Magnitude="8652.282471952069" />
+              <Entry Granul="Days" Value="1.0" Magnitude="16726.301718262777" />
+              <Entry Granul="Days" Value="7.0" Magnitude="5037.762317355073" />
+            </DurationOutputList>
+          </Location>
+        </Event>
+      </Events>
+    </WaterYear>
+    <WaterYear WaterYearNum="17" DateStart="1 December 3016, 00:00" DateEnd="3 December 3016, 00:00" StratificationWeight="0.006631558657793302">
+      <Events>
+        <Event EventDate="01Dec3016" EventDateStart="29Nov3016, 00:00" EventDateEnd="10Dec3016, 00:00" EventDayOfYear="336" ShapeSetName="1997">
+          <Location Name="SCC-SCC N Inflow-Tule" LocType="HdWtr" DssFile="/tmp/tmp.6059mOvuaI/study/runs/WCM/RainAP/realization 1/lifecycle 1/Rain.dss" DssPath="//SCC-SCC N Inflow-Tule/FLOW//1Hour/C:000017|WCM:RainAP:HydroSampl-RainHS/" DurationGranul="Peak" DurationValue="0.0">
+            <Magnitude Days7="5336.572411196241" />
+            <DurationOutputList>
+              <Entry Granul="Peak" Value="0.0" Magnitude="37105.21723432855" />
+              <Entry Granul="Days" Value="3.0" Magnitude="9165.484400609477" />
+              <Entry Granul="Days" Value="1.0" Magnitude="17718.406440796378" />
+              <Entry Granul="Days" Value="7.0" Magnitude="5336.572411196244" />
+            </DurationOutputList>
+          </Location>
+        </Event>
+      </Events>
+    </WaterYear>
+    <WaterYear WaterYearNum="18" DateStart="1 December 3017, 00:00" DateEnd="3 December 3017, 00:00" StratificationWeight="0.0053790616835264204">
+      <Events>
+        <Event EventDate="01Dec3017" EventDateStart="27Nov3017, 03:00" EventDateEnd="09Dec3017, 03:00" EventDayOfYear="335" ShapeSetName="2017">
+          <Location Name="SCC-SCC N Inflow-Tule" LocType="HdWtr" DssFile="/tmp/tmp.6059mOvuaI/study/runs/WCM/RainAP/realization 1/lifecycle 1/Rain.dss" DssPath="//SCC-SCC N Inflow-Tule/FLOW//1Hour/C:000018|WCM:RainAP:HydroSampl-RainHS/" DurationGranul="Peak" DurationValue="0.0">
+            <Magnitude Days7="5807.625652417347" />
+            <DurationOutputList>
+              <Entry Granul="Peak" Value="0.0" Magnitude="18361.58973572149" />
+              <Entry Granul="Days" Value="3.0" Magnitude="8094.26878575635" />
+              <Entry Granul="Days" Value="1.0" Magnitude="12011.489613382066" />
+              <Entry Granul="Days" Value="7.0" Magnitude="5807.625652417346" />
+            </DurationOutputList>
+          </Location>
+        </Event>
+      </Events>
+    </WaterYear>
+    <WaterYear WaterYearNum="19" DateStart="1 December 3018, 00:00" DateEnd="3 December 3018, 00:00" StratificationWeight="0.004363122772227723">
+      <Events>
+        <Event EventDate="01Dec3018" EventDateStart="29Nov3018, 00:00" EventDateEnd="10Dec3018, 00:00" EventDayOfYear="335" ShapeSetName="1997">
+          <Location Name="SCC-SCC N Inflow-Tule" LocType="HdWtr" DssFile="/tmp/tmp.6059mOvuaI/study/runs/WCM/RainAP/realization 1/lifecycle 1/Rain.dss" DssPath="//SCC-SCC N Inflow-Tule/FLOW//1Hour/C:000019|WCM:RainAP:HydroSampl-RainHS/" DurationGranul="Peak" DurationValue="0.0">
+            <Magnitude Days7="6111.946339957187" />
+            <DurationOutputList>
+              <Entry Granul="Peak" Value="0.0" Magnitude="42496.396412212234" />
+              <Entry Granul="Days" Value="3.0" Magnitude="10497.177686319943" />
+              <Entry Granul="Days" Value="1.0" Magnitude="20292.79114970806" />
+              <Entry Granul="Days" Value="7.0" Magnitude="6111.94633995719" />
+            </DurationOutputList>
+          </Location>
+        </Event>
+      </Events>
+    </WaterYear>
+    <WaterYear WaterYearNum="20" DateStart="1 December 3019, 00:00" DateEnd="3 December 3019, 00:00" StratificationWeight="0.0035390633990745046">
+      <Events>
+        <Event EventDate="01Dec3019" EventDateStart="29Nov3019, 09:00" EventDateEnd="12Dec3019, 09:00" EventDayOfYear="335" ShapeSetName="2023">
+          <Location Name="SCC-SCC N Inflow-Tule" LocType="HdWtr" DssFile="/tmp/tmp.6059mOvuaI/study/runs/WCM/RainAP/realization 1/lifecycle 1/Rain.dss" DssPath="//SCC-SCC N Inflow-Tule/FLOW//1Hour/C:000020|WCM:RainAP:HydroSampl-RainHS/" DurationGranul="Peak" DurationValue="0.0">
+            <Magnitude Days7="7103.6643297551755" />
+            <DurationOutputList>
+              <Entry Granul="Peak" Value="0.0" Magnitude="41782.66216665748" />
+              <Entry Granul="Days" Value="3.0" Magnitude="13112.575982699565" />
+              <Entry Granul="Days" Value="1.0" Magnitude="24649.19956815986" />
+              <Entry Granul="Days" Value="7.0" Magnitude="7103.664329755174" />
+            </DurationOutputList>
+          </Location>
+        </Event>
+      </Events>
+    </WaterYear>
+    <WaterYear WaterYearNum="21" DateStart="1 December 3020, 00:00" DateEnd="3 December 3020, 00:00" StratificationWeight="0.0028706434351087884">
+      <Events>
+        <Event EventDate="01Dec3020" EventDateStart="29Nov3020, 09:00" EventDateEnd="12Dec3020, 09:00" EventDayOfYear="336" ShapeSetName="2023">
+          <Location Name="SCC-SCC N Inflow-Tule" LocType="HdWtr" DssFile="/tmp/tmp.6059mOvuaI/study/runs/WCM/RainAP/realization 1/lifecycle 1/Rain.dss" DssPath="//SCC-SCC N Inflow-Tule/FLOW//1Hour/C:000021|WCM:RainAP:HydroSampl-RainHS/" DurationGranul="Peak" DurationValue="0.0">
+            <Magnitude Days7="7287.73559707218" />
+            <DurationOutputList>
+              <Entry Granul="Peak" Value="0.0" Magnitude="42865.341079944475" />
+              <Entry Granul="Days" Value="3.0" Magnitude="13452.351113798599" />
+              <Entry Granul="Days" Value="1.0" Magnitude="25287.913503988155" />
+              <Entry Granul="Days" Value="7.0" Magnitude="7287.735597072185" />
+            </DurationOutputList>
+          </Location>
+        </Event>
+      </Events>
+    </WaterYear>
+    <WaterYear WaterYearNum="22" DateStart="1 December 3021, 00:00" DateEnd="3 December 3021, 00:00" StratificationWeight="0.002328467394420608">
+      <Events>
+        <Event EventDate="01Dec3021" EventDateStart="29Nov3021, 09:00" EventDateEnd="12Dec3021, 09:00" EventDayOfYear="335" ShapeSetName="2023">
+          <Location Name="SCC-SCC N Inflow-Tule" LocType="HdWtr" DssFile="/tmp/tmp.6059mOvuaI/study/runs/WCM/RainAP/realization 1/lifecycle 1/Rain.dss" DssPath="//SCC-SCC N Inflow-Tule/FLOW//1Hour/C:000022|WCM:RainAP:HydroSampl-RainHS/" DurationGranul="Peak" DurationValue="0.0">
+            <Magnitude Days7="7807.221994656862" />
+            <DurationOutputList>
+              <Entry Granul="Peak" Value="0.0" Magnitude="45920.880255625474" />
+              <Entry Granul="Days" Value="3.0" Magnitude="14411.265350747455" />
+              <Entry Granul="Days" Value="1.0" Magnitude="27090.493594009193" />
+              <Entry Granul="Days" Value="7.0" Magnitude="7807.221994656855" />
+            </DurationOutputList>
+          </Location>
+        </Event>
+      </Events>
+    </WaterYear>
+    <WaterYear WaterYearNum="23" DateStart="1 December 3022, 00:00" DateEnd="3 December 3022, 00:00" StratificationWeight="0.0018886916921031505">
+      <Events>
+        <Event EventDate="01Dec3022" EventDateStart="29Nov3022, 09:00" EventDateEnd="12Dec3022, 09:00" EventDayOfYear="335" ShapeSetName="2023">
+          <Location Name="SCC-SCC N Inflow-Tule" LocType="HdWtr" DssFile="/tmp/tmp.6059mOvuaI/study/runs/WCM/RainAP/realization 1/lifecycle 1/Rain.dss" DssPath="//SCC-SCC N Inflow-Tule/FLOW//1Hour/C:000023|WCM:RainAP:HydroSampl-RainHS/" DurationGranul="Peak" DurationValue="0.0">
+            <Magnitude Days7="8805.575812800878" />
+            <DurationOutputList>
+              <Entry Granul="Peak" Value="0.0" Magnitude="51793.044024903924" />
+              <Entry Granul="Days" Value="3.0" Magnitude="16254.115700981107" />
+              <Entry Granul="Days" Value="1.0" Magnitude="30554.708872311083" />
+              <Entry Granul="Days" Value="7.0" Magnitude="8805.57581280088" />
+            </DurationOutputList>
+          </Location>
+        </Event>
+      </Events>
+    </WaterYear>
+    <WaterYear WaterYearNum="24" DateStart="1 December 3023, 00:00" DateEnd="3 December 3023, 00:00" StratificationWeight="0.0015319760613211608">
+      <Events>
+        <Event EventDate="01Dec3023" EventDateStart="29Nov3023, 09:00" EventDateEnd="12Dec3023, 09:00" EventDayOfYear="335" ShapeSetName="2023">
+          <Location Name="SCC-SCC N Inflow-Tule" LocType="HdWtr" DssFile="/tmp/tmp.6059mOvuaI/study/runs/WCM/RainAP/realization 1/lifecycle 1/Rain.dss" DssPath="//SCC-SCC N Inflow-Tule/FLOW//1Hour/C:000024|WCM:RainAP:HydroSampl-RainHS/" DurationGranul="Peak" DurationValue="0.0">
+            <Magnitude Days7="9049.150706141116" />
+            <DurationOutputList>
+              <Entry Granul="Peak" Value="0.0" Magnitude="53225.71412420541" />
+              <Entry Granul="Days" Value="3.0" Magnitude="16703.727921961698" />
+              <Entry Granul="Days" Value="1.0" Magnitude="31399.896071062623" />
+              <Entry Granul="Days" Value="7.0" Magnitude="9049.150706141123" />
+            </DurationOutputList>
+          </Location>
+        </Event>
+      </Events>
+    </WaterYear>
+    <WaterYear WaterYearNum="25" DateStart="1 December 3024, 00:00" DateEnd="3 December 3024, 00:00" StratificationWeight="0.001242633015369421">
+      <Events>
+        <Event EventDate="01Dec3024" EventDateStart="29Nov3024, 09:00" EventDateEnd="12Dec3024, 09:00" EventDayOfYear="336" ShapeSetName="2023">
+          <Location Name="SCC-SCC N Inflow-Tule" LocType="HdWtr" DssFile="/tmp/tmp.6059mOvuaI/study/runs/WCM/RainAP/realization 1/lifecycle 1/Rain.dss" DssPath="//SCC-SCC N Inflow-Tule/FLOW//1Hour/C:000025|WCM:RainAP:HydroSampl-RainHS/" DurationGranul="Peak" DurationValue="0.0">
+            <Magnitude Days7="9847.21031742811" />
+            <DurationOutputList>
+              <Entry Granul="Peak" Value="0.0" Magnitude="57919.77814234683" />
+              <Entry Granul="Days" Value="3.0" Magnitude="18176.857395139512" />
+              <Entry Granul="Days" Value="1.0" Magnitude="34169.10499095805" />
+              <Entry Granul="Days" Value="7.0" Magnitude="9847.210317428111" />
+            </DurationOutputList>
+          </Location>
+        </Event>
+      </Events>
+    </WaterYear>
+    <WaterYear WaterYearNum="26" DateStart="1 December 3025, 00:00" DateEnd="3 December 3025, 00:00" StratificationWeight="0.0010079379501232166">
+      <Events>
+        <Event EventDate="01Dec3025" EventDateStart="29Nov3025, 09:00" EventDateEnd="12Dec3025, 09:00" EventDayOfYear="335" ShapeSetName="2023">
+          <Location Name="SCC-SCC N Inflow-Tule" LocType="HdWtr" DssFile="/tmp/tmp.6059mOvuaI/study/runs/WCM/RainAP/realization 1/lifecycle 1/Rain.dss" DssPath="//SCC-SCC N Inflow-Tule/FLOW//1Hour/C:000026|WCM:RainAP:HydroSampl-RainHS/" DurationGranul="Peak" DurationValue="0.0">
+            <Magnitude Days7="10735.755114457394" />
+            <DurationOutputList>
+              <Entry Granul="Peak" Value="0.0" Magnitude="63146.06212070246" />
+              <Entry Granul="Days" Value="3.0" Magnitude="19817.012479083412" />
+              <Entry Granul="Days" Value="1.0" Magnitude="37252.29093704564" />
+              <Entry Granul="Days" Value="7.0" Magnitude="10735.755114457386" />
+            </DurationOutputList>
+          </Location>
+        </Event>
+      </Events>
+    </WaterYear>
+    <WaterYear WaterYearNum="27" DateStart="1 December 3026, 00:00" DateEnd="3 December 3026, 00:00" StratificationWeight="8.175695468679578E-4">
+      <Events>
+        <Event EventDate="01Dec3026" EventDateStart="29Nov3026, 09:00" EventDateEnd="12Dec3026, 09:00" EventDayOfYear="335" ShapeSetName="2023">
+          <Location Name="SCC-SCC N Inflow-Tule" LocType="HdWtr" DssFile="/tmp/tmp.6059mOvuaI/study/runs/WCM/RainAP/realization 1/lifecycle 1/Rain.dss" DssPath="//SCC-SCC N Inflow-Tule/FLOW//1Hour/C:000027|WCM:RainAP:HydroSampl-RainHS/" DurationGranul="Peak" DurationValue="0.0">
+            <Magnitude Days7="11471.433139182822" />
+            <DurationOutputList>
+              <Entry Granul="Peak" Value="0.0" Magnitude="67473.20723111843" />
+              <Entry Granul="Days" Value="3.0" Magnitude="21174.992466624168" />
+              <Entry Granul="Days" Value="1.0" Magnitude="39805.04027986148" />
+              <Entry Granul="Days" Value="7.0" Magnitude="11471.433139182822" />
+            </DurationOutputList>
+          </Location>
+        </Event>
+      </Events>
+    </WaterYear>
+    <WaterYear WaterYearNum="28" DateStart="1 December 3027, 00:00" DateEnd="3 December 3027, 00:00" StratificationWeight="6.631558657792525E-4">
+      <Events>
+        <Event EventDate="01Dec3027" EventDateStart="29Nov3027, 09:00" EventDateEnd="12Dec3027, 09:00" EventDayOfYear="335" ShapeSetName="2023">
+          <Location Name="SCC-SCC N Inflow-Tule" LocType="HdWtr" DssFile="/tmp/tmp.6059mOvuaI/study/runs/WCM/RainAP/realization 1/lifecycle 1/Rain.dss" DssPath="//SCC-SCC N Inflow-Tule/FLOW//1Hour/C:000028|WCM:RainAP:HydroSampl-RainHS/" DurationGranul="Peak" DurationValue="0.0">
+            <Magnitude Days7="12268.141272191662" />
+            <DurationOutputList>
+              <Entry Granul="Peak" Value="0.0" Magnitude="72159.32206167154" />
+              <Entry Granul="Days" Value="3.0" Magnitude="22645.62726088861" />
+              <Entry Granul="Days" Value="1.0" Magnitude="42569.559668235735" />
+              <Entry Granul="Days" Value="7.0" Magnitude="12268.141272191666" />
+            </DurationOutputList>
+          </Location>
+        </Event>
+      </Events>
+    </WaterYear>
+    <WaterYear WaterYearNum="29" DateStart="1 December 3028, 00:00" DateEnd="3 December 3028, 00:00" StratificationWeight="5.379061683526976E-4">
+      <Events>
+        <Event EventDate="01Dec3028" EventDateStart="29Nov3028, 09:00" EventDateEnd="12Dec3028, 09:00" EventDayOfYear="336" ShapeSetName="2023">
+          <Location Name="SCC-SCC N Inflow-Tule" LocType="HdWtr" DssFile="/tmp/tmp.6059mOvuaI/study/runs/WCM/RainAP/realization 1/lifecycle 1/Rain.dss" DssPath="//SCC-SCC N Inflow-Tule/FLOW//1Hour/C:000029|WCM:RainAP:HydroSampl-RainHS/" DurationGranul="Peak" DurationValue="0.0">
+            <Magnitude Days7="12917.31886203241" />
+            <DurationOutputList>
+              <Entry Granul="Peak" Value="0.0" Magnitude="75977.68490419279" />
+              <Entry Granul="Days" Value="3.0" Magnitude="23843.93704551576" />
+              <Entry Granul="Days" Value="1.0" Magnitude="44822.15878108166" />
+              <Entry Granul="Days" Value="7.0" Magnitude="12917.318862032398" />
+            </DurationOutputList>
+          </Location>
+        </Event>
+      </Events>
+    </WaterYear>
+    <WaterYear WaterYearNum="30" DateStart="1 December 3029, 00:00" DateEnd="3 December 3029, 00:00" StratificationWeight="4.36312277222739E-4">
+      <Events>
+        <Event EventDate="01Dec3029" EventDateStart="29Nov3029, 09:00" EventDateEnd="12Dec3029, 09:00" EventDayOfYear="335" ShapeSetName="2023">
+          <Location Name="SCC-SCC N Inflow-Tule" LocType="HdWtr" DssFile="/tmp/tmp.6059mOvuaI/study/runs/WCM/RainAP/realization 1/lifecycle 1/Rain.dss" DssPath="//SCC-SCC N Inflow-Tule/FLOW//1Hour/C:000030|WCM:RainAP:HydroSampl-RainHS/" DurationGranul="Peak" DurationValue="0.0">
+            <Magnitude Days7="14019.022559639618" />
+            <DurationOutputList>
+              <Entry Granul="Peak" Value="0.0" Magnitude="82457.73678559494" />
+              <Entry Granul="Days" Value="3.0" Magnitude="25877.55980339086" />
+              <Entry Granul="Days" Value="1.0" Magnitude="48644.99063893713" />
+              <Entry Granul="Days" Value="7.0" Magnitude="14019.022559639621" />
+            </DurationOutputList>
+          </Location>
+        </Event>
+      </Events>
+    </WaterYear>
+    <WaterYear WaterYearNum="31" DateStart="1 December 3030, 00:00" DateEnd="3 December 3030, 00:00" StratificationWeight="3.53906339907506E-4">
+      <Events>
+        <Event EventDate="01Dec3030" EventDateStart="29Nov3030, 09:00" EventDateEnd="12Dec3030, 09:00" EventDayOfYear="335" ShapeSetName="2023">
+          <Location Name="SCC-SCC N Inflow-Tule" LocType="HdWtr" DssFile="/tmp/tmp.6059mOvuaI/study/runs/WCM/RainAP/realization 1/lifecycle 1/Rain.dss" DssPath="//SCC-SCC N Inflow-Tule/FLOW//1Hour/C:000031|WCM:RainAP:HydroSampl-RainHS/" DurationGranul="Peak" DurationValue="0.0">
+            <Magnitude Days7="14536.792619661128" />
+            <DurationOutputList>
+              <Entry Granul="Peak" Value="0.0" Magnitude="85503.18072743085" />
+              <Entry Granul="Days" Value="3.0" Magnitude="26833.305871678516" />
+              <Entry Granul="Days" Value="1.0" Magnitude="50441.61516220317" />
+              <Entry Granul="Days" Value="7.0" Magnitude="14536.792619661132" />
+            </DurationOutputList>
+          </Location>
+        </Event>
+      </Events>
+    </WaterYear>
+    <WaterYear WaterYearNum="32" DateStart="1 December 3031, 00:00" DateEnd="3 December 3031, 00:00" StratificationWeight="2.8706434351088994E-4">
+      <Events>
+        <Event EventDate="01Dec3031" EventDateStart="29Nov3031, 09:00" EventDateEnd="12Dec3031, 09:00" EventDayOfYear="335" ShapeSetName="2023">
+          <Location Name="SCC-SCC N Inflow-Tule" LocType="HdWtr" DssFile="/tmp/tmp.6059mOvuaI/study/runs/WCM/RainAP/realization 1/lifecycle 1/Rain.dss" DssPath="//SCC-SCC N Inflow-Tule/FLOW//1Hour/C:000032|WCM:RainAP:HydroSampl-RainHS/" DurationGranul="Peak" DurationValue="0.0">
+            <Magnitude Days7="15861.73694168633" />
+            <DurationOutputList>
+              <Entry Granul="Peak" Value="0.0" Magnitude="93296.29966253092" />
+              <Entry Granul="Days" Value="3.0" Magnitude="29279.00604681625" />
+              <Entry Granul="Days" Value="1.0" Magnitude="55039.07578171769" />
+              <Entry Granul="Days" Value="7.0" Magnitude="15861.736941686322" />
+            </DurationOutputList>
+          </Location>
+        </Event>
+      </Events>
+    </WaterYear>
+    <WaterYear WaterYearNum="33" DateStart="1 December 3032, 00:00" DateEnd="3 December 3032, 00:00" StratificationWeight="0.0012328467394420173">
+      <Events>
+        <Event EventDate="01Dec3032" EventDateStart="29Nov3032, 09:00" EventDateEnd="12Dec3032, 09:00" EventDayOfYear="336" ShapeSetName="2023">
+          <Location Name="SCC-SCC N Inflow-Tule" LocType="HdWtr" DssFile="/tmp/tmp.6059mOvuaI/study/runs/WCM/RainAP/realization 1/lifecycle 1/Rain.dss" DssPath="//SCC-SCC N Inflow-Tule/FLOW//1Hour/C:000033|WCM:RainAP:HydroSampl-RainHS/" DurationGranul="Peak" DurationValue="0.0">
+            <Magnitude Days7="16226.36461830716" />
+            <DurationOutputList>
+              <Entry Granul="Peak" Value="0.0" Magnitude="95440.98363430108" />
+              <Entry Granul="Days" Value="3.0" Magnitude="29952.068271203574" />
+              <Entry Granul="Days" Value="1.0" Magnitude="56304.30735121262" />
+              <Entry Granul="Days" Value="7.0" Magnitude="16226.364618307165" />
+            </DurationOutputList>
+          </Location>
+        </Event>
+      </Events>
+    </WaterYear>
+  </WaterYears>
+</HSLifecycle>
+

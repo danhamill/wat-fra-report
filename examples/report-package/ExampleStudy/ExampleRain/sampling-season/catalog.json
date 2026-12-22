@@ -1,0 +1,38 @@
+{
+  "archive_schema_version": 3,
+  "report": {
+    "id": "sampling-season",
+    "renderer_revision": 2,
+    "schema_version": 1,
+    "title": "Sampling Season Report"
+  },
+  "snapshots": [
+    {
+      "bundle_fingerprint": "0a4b1839c4913db35b0e6b5e820509764a872e392584dbf4af8ead392af78f9f",
+      "captured_at": "2026-12-17T00:31:08.140986+00:00",
+      "coverage": {
+        "complete_lifecycles": 40,
+        "configured_lifecycles": 40,
+        "configured_realizations": 10,
+        "event_count": 120,
+        "hsx_files": 40,
+        "present_lifecycles": 40,
+        "present_realizations": 10
+      },
+      "model_state_fingerprint": "4dfc8eab67490d91b86e24bc1fed91d9a3bd17cf2be0200bf5b12d5453085aa9",
+      "quality": {
+        "errors": 0,
+        "findings": [],
+        "information": 0,
+        "is_valid": true,
+        "warnings": 0
+      },
+      "report": "run-example/report.html",
+      "report_id": "sampling-season",
+      "report_title": "Sampling Season Report",
+      "simulation": "ExampleRain",
+      "state_fingerprint": "83163dcc10e2729ebeba14c00b0a85f9c2d6c65b1f6042afdcfa8328534bb02b",
+      "study": "ExampleStudy"
+    }
+  ]
+}

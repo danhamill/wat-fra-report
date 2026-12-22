@@ -1,0 +1,45 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<WatSimulation SimulationName="SyntheticRain" Description="Synthetic RainFRA-like compute" FPart="Existing_Conditions:SyntheticRain" HasComputed="true" ComputeError="false" Parent="SyntheticRain" LastComputedBy="Test User" LastComputedDate="1797370851004" IsFrmSimulation="true" StopOnError="true" StopEventOnError="true" OutputVarsOptional="false" SaveRealizationResults="true" SaveEventFolders="false" SaveLifecycleDssFiles="true" NumRealizations="2" NumLifeCycles="4" YearsInRealization="100" LifecycleSeed="0" EventSeed="0" RealizationSeed="0" CalcConvergence="false" MinConvergenceRealization="2">
+  <ModelAlternatives ModelAlternativeCount="1">
+    <ModelAlternative0 Program="Scripting" Name="SyntheticPostProcess" File="scripting/SyntheticPostProcess.scAlt">
+      <Description />
+      <OutputVariables>
+        <OutputVariable0 Class="hec2.wat.plugin.java.impl.scripting.model.ScriptingOutputVariableImpl" Plugin="" Name="Synthetic-Peak" Description="" Value="0.0" ParamId="-1" Parameter="Flow" Units="cfs" pdcFileName="runs/Existing_Conditions/SyntheticRain/SyntheticRain.dss" pdcDSSPath="/SyntheticRain/Scripting-SyntheticPostProcess/Event-Flow/Output Variable/Synthetic-Peak/C:000001|Existing_Conditions:SyntheticRain/" pdcXParam="Event" pdcXUnits="" pdcYParam="Flow" pdcYUnits="cfs" pdcYType="Flow" pdcLabel="lifecycle 1">
+          <Statistic>MAX</Statistic>
+          <DataLocationName>Synthetic-Peak</DataLocationName>
+        </OutputVariable0>
+      </OutputVariables>
+    </ModelAlternative0>
+  </ModelAlternatives>
+  <HydrologicEventAlt>
+    <ModelAlternative Program="Hydrologic Sampling" Name="SyntheticRain" File="hs/SyntheticRain.hs">
+      <Description>
+        <desc cnt="0" value="Portable synthetic Hydrologic Sampling fixture" />
+      </Description>
+      <OutputVariables>
+        <DSSOutput0 Class="hec2.wat.plugin.hs.hs1.command.HsOutputVariableImpl" Plugin="Hydrologic Sampling" Name="SYN-SYN N Inflow-Test - AVG 7 DAY MAX" Description="Output Duration Flow at this location" Value="0.0" ParamId="-65523" Units="cfs" pdcFileName="runs/Existing_Conditions/SyntheticRain/SyntheticRain.dss" pdcDSSPath="/SyntheticRain/Hydrologic Sampling-SyntheticRain/Event-Flow/Output Variable/SYN-SYN N Inflow-Test - AVG 7 DAY MAX/C:000001|Existing_Conditions:SyntheticRain/" pdcXParam="Event" pdcXUnits="" pdcYParam="Flow" pdcYUnits="cfs" pdcYType="Flow" pdcLabel="lifecycle 1">
+          <SrcFile>runs/Existing_Conditions/SyntheticRain/realization 1/lifecycle 1/SyntheticRain.dss</SrcFile>
+        </DSSOutput0>
+        <OutputVariable1 Class="hec2.wat.model.tracking.OutputVariableImpl" Plugin="Hydrologic Sampling" Name="Bin Weight" Description="Bin weight after stratification" Value="0.0" ParamId="-1" Units="" pdcFileName="runs/Existing_Conditions/SyntheticRain/SyntheticRain.dss" pdcDSSPath="/SyntheticRain/Hydrologic Sampling-SyntheticRain/Event-undef/Output Variable/Bin Weight/C:000001|Existing_Conditions:SyntheticRain/" pdcXParam="Event" pdcXUnits="" pdcYParam="undef" pdcYUnits="" pdcYType="" pdcLabel="lifecycle 1" />
+      </OutputVariables>
+      <FrequencyOutputVariables>
+        <DSSOutput0 Class="hec2.wat.plugin.hs.hs1.command.HsOutputVariableImpl" Plugin="Hydrologic Sampling" Name="SYN-SYN N Inflow-Test - AVG 7 DAY MAX" Description="Output Duration Flow at this location" Value="0.0" ParamId="-65523" Units="cfs" pdcFileName="runs/Existing_Conditions/SyntheticRain/SyntheticRain.dss" pdcDSSPath="/SyntheticRain/Hydrologic Sampling-SyntheticRain/Probability-Flow/Frequency/SYN-SYN N Inflow-Test - AVG 7 DAY MAX/C:000001|Existing_Conditions:SyntheticRain/" pdcXParam="Probability" pdcXUnits="Exceedance" pdcYParam="Flow" pdcYUnits="cfs" pdcYType="Log" pdcLabel="Realization 2" />
+      </FrequencyOutputVariables>
+    </ModelAlternative>
+  </HydrologicEventAlt>
+  <TimeWindowManager Class="hec2.plugin.timewindow.TimeWindowManagerImpl" />
+  <RestartWatOnError>
+    false
+    <NumErrorsToRestart>3</NumErrorsToRestart>
+    <MaxTimesToRestart>3</MaxTimesToRestart>
+  </RestartWatOnError>
+  <UseStratifiedSampling>true</UseStratifiedSampling>
+  <OutputTracker PlottingPosition="HAZEN">
+    <UseDefaultFreqMethod>false</UseDefaultFreqMethod>
+  </OutputTracker>
+  <KeepOutputFilters Enabled="true">
+    <Filter>*.hsr</Filter>
+    <Filter>*.hsx</Filter>
+  </KeepOutputFilters>
+  <EditUserSeedsAllowed>false</EditUserSeedsAllowed>
+</WatSimulation>

@@ -1,0 +1,76 @@
+{
+  "archive_schema_version": 3,
+  "report": {
+    "id": "output-variable-report",
+    "renderer_revision": 8,
+    "schema_version": 1,
+    "title": "Output Variable Report"
+  },
+  "snapshots": [
+    {
+      "bundle_fingerprint": "97b4fc4a89ccac7a1197601b0428e97ab41e6724b9b8da2e30a42e9b8895b092",
+      "captured_at": "2026-12-17T00:31:08.215934+00:00",
+      "coverage": {
+        "configured_lifecycles": 40,
+        "configured_realizations": 10,
+        "event_count": 0,
+        "frequency_declared_outputs": 3,
+        "frequency_expected_records": 33,
+        "frequency_incomplete_records": 0,
+        "frequency_invalid_declarations": 0,
+        "frequency_invalid_records": 0,
+        "frequency_missing_records": 0,
+        "frequency_point_rows": 396,
+        "frequency_present_records": 33,
+        "output_variable_cell_rows": 400,
+        "output_variable_declared_outputs": 1,
+        "output_variable_expected_records": 10,
+        "output_variable_incomplete_records": 2,
+        "output_variable_invalid_declarations": 0,
+        "output_variable_invalid_records": 0,
+        "output_variable_missing_cells": 2,
+        "output_variable_missing_records": 0,
+        "output_variable_present_records": 10,
+        "present_lifecycles": 40,
+        "present_realizations": 10
+      },
+      "model_state_fingerprint": "4dfc8eab67490d91b86e24bc1fed91d9a3bd17cf2be0200bf5b12d5453085aa9",
+      "quality": {
+        "errors": 2,
+        "findings": [
+          {
+            "code": "output-variable-value-missing",
+            "family": "output_variable",
+            "message": "Output 'Example Dam-Pool OUT 1HOUR', realization 3, lifecycle 'lifecycle 10', event 7 contains HEC-DSS no-data; the realization is incomplete. Rerun realization 3 to obtain complete output.",
+            "output_name": "Example Dam-Pool OUT 1HOUR",
+            "owner_name": "ExampleReservoir",
+            "owner_program": "ResSim",
+            "realization_number": 3,
+            "severity": "error",
+            "source_pathname": "/ExampleRain/ResSim-ExampleReservoir/Event-Flow/Output Variable/Example Dam-Pool OUT 1HOUR/C:000002|Existing Conditions:ExampleRain/"
+          },
+          {
+            "code": "output-variable-value-missing",
+            "family": "output_variable",
+            "message": "Output 'Example Dam-Pool OUT 1HOUR', realization 8, lifecycle 'lifecycle 32', event 4 contains HEC-DSS no-data; the realization is incomplete. Rerun realization 8 to obtain complete output.",
+            "output_name": "Example Dam-Pool OUT 1HOUR",
+            "owner_name": "ExampleReservoir",
+            "owner_program": "ResSim",
+            "realization_number": 8,
+            "severity": "error",
+            "source_pathname": "/ExampleRain/ResSim-ExampleReservoir/Event-Flow/Output Variable/Example Dam-Pool OUT 1HOUR/C:000007|Existing Conditions:ExampleRain/"
+          }
+        ],
+        "information": 0,
+        "is_valid": false,
+        "warnings": 0
+      },
+      "report": "run-example/report.html",
+      "report_id": "output-variable-report",
+      "report_title": "Output Variable Report",
+      "simulation": "ExampleRain",
+      "state_fingerprint": "a3f6b4a4da2400ff13bd278bfae483690bf41269dc3d0e321e18fda3050c9446",
+      "study": "ExampleStudy"
+    }
+  ]
+}

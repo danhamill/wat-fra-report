@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<HSLifecycle HSAlternative="SyntheticRain" Type="Hydrograph" Method="Artificial">
+  <HeadwaterFlows>
+    <Location Name="SYN-SYN N Inflow-Test" />
+  </HeadwaterFlows>
+  <WaterYears>
+    <WaterYear WaterYearNum="3101" DateStart="1 January 3101, 00:00" DateEnd="31 December 3101, 00:00" StratificationWeight="1.0">
+      <Events>
+        <Event EventDate="01Jan3101" EventDateStart="01Jan3101, 00:00" EventDateEnd="08Jan3101, 00:00" EventDayOfYear="1" ShapeSetName="SyntheticShapes">
+          <Location Name="SYN-SYN N Inflow-Test" LocType="HdWtr"><Magnitude Days7="1100.0" /></Location>
+        </Event>
+        <Event EventDate="01Feb3101" EventDateStart="01Feb3101, 00:00" EventDateEnd="08Feb3101, 00:00" EventDayOfYear="32" ShapeSetName="SyntheticShapes">
+          <Location Name="SYN-SYN N Inflow-Test" LocType="HdWtr"><Magnitude Days7="700.0" /></Location>
+        </Event>
+        <Event EventDate="01Mar3101" EventDateStart="01Mar3101, 00:00" EventDateEnd="08Mar3101, 00:00" EventDayOfYear="60" ShapeSetName="SyntheticShapes">
+          <Location Name="SYN-SYN N Inflow-Test" LocType="HdWtr"><Magnitude Days7="250.0" /></Location>
+        </Event>
+      </Events>
+    </WaterYear>
+  </WaterYears>
+</HSLifecycle>

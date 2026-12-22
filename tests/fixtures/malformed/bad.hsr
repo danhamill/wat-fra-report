@@ -1,0 +1,38 @@
+Tue Dec 15 21:40:35 GMT 2026
+Hydrologic Sampling Alternative: BrokenSampler
+Hydrologic Sampling Type: Hydrograph
+Hydrologic Sampling Method: Artificial
+Alternative DOES use stratified sampling.
+
+Stratification Settings :
+	Distribution: EXPONENTIAL
+	Key Location: SYN-SYN N Inflow-Test
+	Minimum Exceedance Probability: 0.001
+Headwater Flow List:
+	Location: SYN-SYN N Inflow-Test
+
+Watershed: Synthetic Watershed
+Hyetograph Location List:
+Temperature Location List:
+Realization-Specific Primary Flow Distributions:
+	Season Name: Annual
+	SYN-SYN N Inflow-Test: LogPearson3: Days7(MeanLog=2.50,StDvLog=0.40,Skew=0.10)
+		Sub-Samples
+		1250	800	300
+
+Season Name: Annual
+Shape Sets:
+	Shape Set: SyntheticShapes
+
+Sampled Data:
+	Water Year: 3000
+	Start: 1 January 3000, 00:00
+	End: 31 December 3000, 00:00
+	Number of Events: 2
+	Stratification Weight: 0.5
+	Duration: Days7
+	=============================================================================================
+	Start Date&Time  End Date&Time    Exc.Prb. Shape Set        Type   Location                 Magnitude
+	=============================================================================================
+	01Jan3000, malformed event
+	=============================================================================================

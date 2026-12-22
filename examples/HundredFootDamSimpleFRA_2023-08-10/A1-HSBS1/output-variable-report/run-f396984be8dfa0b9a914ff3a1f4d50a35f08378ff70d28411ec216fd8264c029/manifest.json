@@ -1,0 +1,143 @@
+{
+  "archive_schema_version": 3,
+  "artifacts": {
+    "report": "report.html",
+    "sources": []
+  },
+  "bundle": {
+    "algorithm": "sha256",
+    "fingerprint": "f396984be8dfa0b9a914ff3a1f4d50a35f08378ff70d28411ec216fd8264c029",
+    "scope": "report-bundle-v3"
+  },
+  "captured_at": "2026-12-21T23:41:12.064814+00:00",
+  "coverage": {
+    "configured_lifecycles": 10,
+    "configured_realizations": 5,
+    "event_count": 0,
+    "frequency_declared_outputs": 7,
+    "frequency_expected_records": 56,
+    "frequency_incomplete_records": 4,
+    "frequency_invalid_declarations": 0,
+    "frequency_invalid_records": 0,
+    "frequency_missing_records": 0,
+    "frequency_point_rows": 8400,
+    "frequency_present_records": 56,
+    "output_variable_cell_rows": 4000,
+    "output_variable_declared_outputs": 8,
+    "output_variable_expected_records": 40,
+    "output_variable_incomplete_records": 0,
+    "output_variable_invalid_declarations": 0,
+    "output_variable_invalid_records": 0,
+    "output_variable_missing_cells": 0,
+    "output_variable_missing_records": 0,
+    "output_variable_present_records": 40,
+    "present_lifecycles": 10,
+    "present_realizations": 5
+  },
+  "limitations": [
+    "The aggregate DSS is fingerprinted but is not copied into the archive.",
+    "Output Variable cells are reported without HSX event enrichment.",
+    "Frequency curves retain native grids; convergence quantiles use documented z-space interpolation without extrapolation.",
+    "Example export: source paths start at the study folder, and raw source copies are omitted. Fingerprints identify the original capture."
+  ],
+  "model_state": {
+    "algorithm": "sha256",
+    "fingerprint": "c8167df92bba29af700b817995874c6248e8a8f98b3e0c59d3e8bafb7173402d",
+    "scope": "simulation-configuration-v1"
+  },
+  "quality": {
+    "errors": 0,
+    "findings": [
+      {
+        "code": "frequency-value-missing",
+        "family": "frequency",
+        "message": "Frequency record contains 1 HEC-DSS no-data value: /A1-HSBS1/ResSim-A1/Probability-Elev/Frequency 05/Hundred Foot Dam-Pool Elev 1DAY/A1:HSBS1:ResSim-A1/",
+        "output_name": "Hundred Foot Dam-Pool Elev 1DAY",
+        "owner_name": "A1",
+        "owner_program": "ResSim",
+        "realization_number": null,
+        "severity": "warning",
+        "source_pathname": "/A1-HSBS1/ResSim-A1/Probability-Elev/Frequency 05/Hundred Foot Dam-Pool Elev 1DAY/A1:HSBS1:ResSim-A1/"
+      },
+      {
+        "code": "frequency-value-missing",
+        "family": "frequency",
+        "message": "Frequency record contains 1 HEC-DSS no-data value: /A1-HSBS1/ResSim-A1/Probability-Elev/Frequency 95/Hundred Foot Dam-Pool Elev 1DAY/A1:HSBS1:ResSim-A1/",
+        "output_name": "Hundred Foot Dam-Pool Elev 1DAY",
+        "owner_name": "A1",
+        "owner_program": "ResSim",
+        "realization_number": null,
+        "severity": "warning",
+        "source_pathname": "/A1-HSBS1/ResSim-A1/Probability-Elev/Frequency 95/Hundred Foot Dam-Pool Elev 1DAY/A1:HSBS1:ResSim-A1/"
+      },
+      {
+        "code": "frequency-value-missing",
+        "family": "frequency",
+        "message": "Frequency record contains 1 HEC-DSS no-data value: /A1-HSBS1/ResSim-A1/Probability-Stor/Frequency 05/Hundred Foot Dam-Pool Stor 1DAY/A1:HSBS1:ResSim-A1/",
+        "output_name": "Hundred Foot Dam-Pool Stor 1DAY",
+        "owner_name": "A1",
+        "owner_program": "ResSim",
+        "realization_number": null,
+        "severity": "warning",
+        "source_pathname": "/A1-HSBS1/ResSim-A1/Probability-Stor/Frequency 05/Hundred Foot Dam-Pool Stor 1DAY/A1:HSBS1:ResSim-A1/"
+      },
+      {
+        "code": "frequency-value-missing",
+        "family": "frequency",
+        "message": "Frequency record contains 1 HEC-DSS no-data value: /A1-HSBS1/ResSim-A1/Probability-Stor/Frequency 95/Hundred Foot Dam-Pool Stor 1DAY/A1:HSBS1:ResSim-A1/",
+        "output_name": "Hundred Foot Dam-Pool Stor 1DAY",
+        "owner_name": "A1",
+        "owner_program": "ResSim",
+        "realization_number": null,
+        "severity": "warning",
+        "source_pathname": "/A1-HSBS1/ResSim-A1/Probability-Stor/Frequency 95/Hundred Foot Dam-Pool Stor 1DAY/A1:HSBS1:ResSim-A1/"
+      }
+    ],
+    "information": 0,
+    "is_valid": true,
+    "warnings": 4
+  },
+  "report": {
+    "id": "output-variable-report",
+    "renderer_revision": 16,
+    "schema_version": 1,
+    "title": "Output Variable Report"
+  },
+  "run_root": "HundredFootDamSimpleFRA_2023-08-10\\runs\\A1\\HSBS1",
+  "simulation": "A1-HSBS1",
+  "sources": [
+    {
+      "archived_path": null,
+      "exists": true,
+      "logical_path": "simulation/A1-HSBS1.simulation",
+      "modified_at": "2026-12-21T17:42:03.646104+00:00",
+      "original_path": "HundredFootDamSimpleFRA_2023-08-10\\wat\\sims\\A1-HSBS1.simulation",
+      "role": "simulation_configuration",
+      "sha256": "40b76dc7549c6f16e706f8bd930e18c27e3881e32c2924dc87dbe21465d38d90",
+      "size": 15124
+    },
+    {
+      "archived_path": null,
+      "exists": true,
+      "logical_path": "aggregate-dss/A1-HSBS1.dss",
+      "modified_at": "2026-12-21T21:37:52.449744+00:00",
+      "original_path": "HundredFootDamSimpleFRA_2023-08-10\\runs\\A1\\HSBS1\\A1-HSBS1.dss",
+      "role": "aggregate_dss_results",
+      "sha256": "853cf7c89f44e70a2b3a6e79e8c58eb448a91de8c3b5f1649823493c556f5ffc",
+      "size": 1059952
+    }
+  ],
+  "state": {
+    "algorithm": "sha256",
+    "fingerprint": "66a308d56c83b40c569010573b08257b816069128b6e7ffa6b07482d99aa2d7a",
+    "scope": "configuration-and-results-v1"
+  },
+  "study": {
+    "name": "HundredFootDamSimpleFRA_2023-08-10",
+    "original_path": "HundredFootDamSimpleFRA_2023-08-10"
+  },
+  "tool": {
+    "name": "wat-fra-report",
+    "version": "0.1.0"
+  }
+}

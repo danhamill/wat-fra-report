@@ -1,0 +1,55 @@
+Tue Dec 15 21:40:36 GMT 2026
+Hydrologic Sampling Alternative: SyntheticRain
+Hydrologic Sampling Type: Flow Frequency
+Hydrologic Sampling Method: Monte Carlo
+Alternative DOES use stratified sampling.
+
+Stratification Settings :
+	Distribution: EXPONENTIAL
+	Key Location: SYN-SYN N Inflow-Test
+	Minimum Exceedance Probability: 0.001
+Headwater Flow List:
+	Location: SYN-SYN N Inflow-Test
+
+Watershed: Synthetic Watershed
+Hyetograph Location List:
+Temperature Location List:
+Realization-Specific Primary Flow Distributions:
+	Season Name: Annual
+	SYN-SYN N Inflow-Test: LogPearson3: Days7(MeanLog=2.55,StDvLog=0.41,Skew=0.12)
+		Sub-Samples
+		1100	700	250
+
+Season Name: Annual
+
+Realization-Specific Precipitation Distribution:
+
+	BASIN AVERAGE:Synthetic Watershed: Pearson3: Days1(Mean=NaN,StDv=NaN,Skew=NaN)
+	Sub-Sample
+
+Season Name: Annual
+Shape Sets:
+	Shape Set: SyntheticShapes
+
+Stratification Bin Edges:
+	          Exdeedance Probability        |     Variable Distribution
+	      Bin Edges          Bin Widths     |       Bin Edges
+	     1.00000000                         |               0
+	          0.50          0.50000000     |             250
+	         0.001          0.49900000     |            1100
+	             0          0.00100000     |        infinity
+
+Sampled Data:
+	Water Year: 3101
+	Start: 1 January 3101, 00:00
+	End: 31 December 3101, 00:00
+	Number of Events: 3
+	Stratification Weight: 1.0
+	Duration: Days7
+	=============================================================================================
+	Start Date&Time  End Date&Time    Exc.Prb. Shape Set        Type   Location                 Magnitude
+	=============================================================================================
+	01Jan3101, 00:00 08Jan3101, 00:00 0.0010   SyntheticShapes  HdWtr  SYN-SYN N Inflow-Test    1100.0
+	01Feb3101, 00:00 08Feb3101, 00:00 0.0100   SyntheticShapes  HdWtr  SYN-SYN N Inflow-Test    700.0
+	01Mar3101, 00:00 08Mar3101, 00:00 0.5000   SyntheticShapes  HdWtr  SYN-SYN N Inflow-Test    250.0
+	=============================================================================================
