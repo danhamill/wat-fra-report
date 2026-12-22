@@ -75,7 +75,7 @@ Simulation selection can be a name, a `.simulation` path relative to the study, 
 - [HEC-WAT DSS paths and run folders](docs/hec-wat-dss-paths.md): aggregate and lifecycle DSS locations, pathname structure, and realization indexing
 - [Aggregate DSS integration plan](docs/aggregate-dss-integration-plan.md): implementation phases, acceptance contract, traceability audit, and remaining Phase 7 work
 - [Browsable report package](examples/report-package/README.md): all three report types for one compact, synthetic ten-realization model state
-- [Hundred Foot Dam example reports](examples/HundredFootDamSimpleFRA_2023-08-10/A1-HSBS1/catalog.html): one version of each report, with study-relative provenance and no raw source copies. Use [the example export script](examples/export-report-example.py) to create a sanitized copy of an existing archive.
+- [Hundred Foot Dam example reports](examples/HundredFootDamSimpleFRA_2023-08-10/A1-HSBS1/catalog.html) ([view on GitHub Pages](https://danhamill.github.io/wat-fra-report/)): one version of each report, with study-relative provenance and no raw source copies. Use [the example export script](examples/export-report-example.py) to create a sanitized copy of an existing archive.
 - [PowerShell workflow](examples/run-study-report.ps1): validate, generate, and optionally open a report
 - [Architecture decisions](docs/decisions/README.md): source authority and discovery rationale
 

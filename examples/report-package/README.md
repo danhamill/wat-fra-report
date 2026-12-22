@@ -2,9 +2,7 @@
 
 This compact synthetic package contains all three report types for the same `ExampleRain` model state. Open [`index.html`](./index.html) and use the model-state catalog to move between reports.
 
-The package can also be published with GitHub Pages. A repository administrator must enable Pages in **Settings > Pages** and select **GitHub Actions** as the source. After this change is merged, the `Publish example report` workflow publishes the package when its files change; it can also be run manually from the Actions tab. The default site URL is `https://danhamill.github.io/wat-fra-report/`, unless a custom domain is configured.
-
-Pages availability for private repositories depends on the GitHub plan, and a Pages site may be publicly accessible even if its repository is private. Check the site's visibility before publishing; do not put real study results or other sensitive data in this example package.
+GitHub Pages publishes the [Hundred Foot Dam catalog](../HundredFootDamSimpleFRA_2023-08-10/A1-HSBS1/catalog.html) instead of this synthetic example.
 
 Included reports:
 

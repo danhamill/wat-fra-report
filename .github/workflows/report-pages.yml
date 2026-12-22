@@ -1,12 +1,15 @@
-name: Publish example report
+name: Publish Hundred Foot Dam reports
 
 on:
   push:
     branches: [main]
     paths:
-      - examples/report-package/**
+      - examples/HundredFootDamSimpleFRA_2023-08-10/A1-HSBS1/**
       - .github/workflows/report-pages.yml
   workflow_dispatch:
+
+env:
+  REPORT_SITE_DIR: examples/HundredFootDamSimpleFRA_2023-08-10/A1-HSBS1
 
 permissions:
   contents: read
@@ -26,8 +29,15 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - uses: actions/configure-pages@v5
+      - name: Stage report site
+        shell: bash
+        run: |
+          site="$RUNNER_TEMP/report-site"
+          mkdir -p "$site"
+          git archive "HEAD:$REPORT_SITE_DIR" | tar -xf - -C "$site"
+          cp "$site/catalog.html" "$site/index.html"
       - uses: actions/upload-pages-artifact@v3
         with:
-          path: examples/report-package
+          path: ${{ runner.temp }}/report-site
       - id: deployment
         uses: actions/deploy-pages@v4
